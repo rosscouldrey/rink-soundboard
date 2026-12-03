@@ -41,7 +41,34 @@ If your association or a teammate already hosts it, open their link in **Safari*
 3. Under **Build and deployment**, set **Source** to *Deploy from a branch*, **Branch** to `main`, and the folder to `/ (root)`. Then click **Save**.
 4. After a minute your link appears at the top of that page, for example `https://yourname.github.io/rink-soundboard/`.
 
-> Any static HTTPS host works too, such as Netlify Drop, Cloudflare Pages or Azure Static Web Apps. It's just a few files; nothing runs on a server.
+### Option C: host your own copy free on Netlify
+
+**C1. Drag and drop (no GitHub needed, about 2 minutes)**
+1. Download this repository: **Code → Download ZIP**, then unzip it.
+2. Go to [app.netlify.com/drop](https://app.netlify.com/drop) and sign up or log in (free).
+3. Drag the unzipped folder (the one containing `index.html`) onto the page.
+4. You get a link like `https://random-name-123.netlify.app`. To choose a friendlier name, go to **Site configuration → Change site name**.
+
+> **Updating a drag-and-drop site:** open your site in Netlify, go to the **Deploys** tab, and drag the new folder onto the drop area there. **Don't** use app.netlify.com/drop again. That creates a *new* site with a new address, and the app would open empty on everyone's phones.
+
+**C2. Connected to GitHub (updates go live automatically)**
+1. Fork this repository (or create your own copy).
+2. In Netlify: **Add new project → Import an existing project → GitHub**, and pick your repository.
+3. Leave **Build command** empty and set **Publish directory** to `/` (or leave it blank). Then deploy.
+4. From then on, every change you commit on GitHub goes live within a minute or so.
+
+> Any static HTTPS host works too, such as Cloudflare Pages or Azure Static Web Apps. It's just a few files; nothing runs on a server.
+
+### Which should I pick?
+
+| | GitHub Pages | Netlify drag-and-drop | Netlify + GitHub |
+|---|---|---|---|
+| Needs a GitHub account | Yes | No | Yes |
+| Setup time | ~5 min | ~2 min | ~5 min |
+| Updating | Upload files on GitHub | Drag folder onto **Deploys** | Automatic on commit |
+| Example address | `yourname.github.io/rink-soundboard` | `your-name.netlify.app` | `your-name.netlify.app` |
+
+> **Pick one address and stick with it.** Songs are saved per web address, so moving hosts means restoring with your setup file and **Re-link song files**.
 
 ---
 
@@ -117,6 +144,7 @@ Songs are stored **on each device** and never uploaded anywhere. The setup file 
 
 - **Your own copy:** pull the latest changes, or replace the files in your repository. Then bump `CACHE` in `sw.js`, for example `rink-soundboard-v1.1`.
 - **On each device:** swipe the app closed and reopen it. Your songs and settings stay.
+- **Netlify drag-and-drop:** drag the new folder onto your site's **Deploys** tab, never onto app.netlify.com/drop again.
 - **Moving to a new web address** (for example from Netlify to GitHub Pages) starts with an empty app. Restore it with your setup file plus Re-link.
 
 ---
