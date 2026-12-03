@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a2350">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Soundboard">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAGk0lEQVR4nO2dO5LcOBBEMRtrzRxDcucukqG76Ai6iwwdZl1dY2SvgQgG1d3oIIH6ZBbzmQqNxCq8yQLRH768fvrShHjEP9kXIHCRHGKI5BBDJIcYIjnEEMkhhkgOMURyiCGSQwyRHGKI5BBDJIcYIjnEkH+zLyCBP9++T/zU688f5lcCzkv5l+znVDhCeV1qyuEnxIiSotSRI16IEWVEoZcDx4l72C0hlgNZiz28ivDJweLEPXSWMMnBq8UeIkU45KihxR4KRdDlqKfFHnBFoI/Pa5vR4AsETQ7wrpmDGSFwclxNiz1oimCNlSub0fDKB0qOyNac/R1FvjY/IOQIaL1tx+kueI58OdhfUme//icky+HR2ayeVqqlkyaHeSvTf882ypSWI4dt+3C02FOgxgQ5rLqG6cQ9vPVGn3Pwdmoaq0uNPwUJTQ6T8oi0uIGu/Dg51lvDq8Ueoj4EjRWijnizXkjYfIlIjsViymhxA35b3JMDvwVZLJYWkB9Yr8reUNiMDniBvmNl2m7wrpmD2SjH5MAsGJPpkl2Hi5ccMuMsgH5g7Tkua0YHrXwXOfQFGNPMNcEpPOzlkBmL4PhhLIfMMAHEj/w9h8x4CEJbLOWYMBehBbBMNMc2PPKTQ8BiJodiw4Pc8LCRQ2b4kehHzljhMuPj96/cC8hql4EcaJ/wtCXdjDlMFiUhOYhiA8eMlKatynHWUBYzPn7/wjGjE//hb93KPgBNiyyW5CgZG8hmBIeHkuMvkM2IJ04O/NigMCOyjfNynIoscDMAt59PONXMlcmiscIRGClMylHm4OsKZkwvVkRywM4UXjNiWnrdsRJgxse79//gy4wcBbaiYWb4+RGwLb3c0yFjRsneiY/39vZfwP9pz7XGSrwZoz+hwFcOqJmSu/308MO7vaflIL2JjTRjNERy82Ni4S4xVuIzg3STcYOjHAgzJfFc/KEf5uHB+hUM6aSfccX44ce5W9mUDUf6Gpfhz7fvp5KmcnIgQB0eXnIgbDjC+Hh/tt7em1O/Vis5Vtm0OJUHFOEhOZa4WePRkpPe2UqOeR6qQBEJBzkhB+nZqB+nTkLv/3KKRqcW0SU5rrMbBZkXTg3XWFmF+mb1OZLDAJD8MEdyxAGy7TiO5PACfOGPIDlsKDlZJIcYIjnEEMkhhkgOMURyiCGSQwyRHDYUONW4R3J4ceQ8FPx0RHKIIZLDgJIzpUE9442Ug2/tcSX/GW/XeQvPcY5nBsiGQ59bCaLY24nvkRzzPJSg0hvDJMcSNyoczwyKdIF7XDkd2zJnfS2HX6sv951gHjyJAYR7mWnOyfH680d8JLx9/jr3g/p4/g1n7zcr7zmmrbKCOjaaqxwI2463z1+zFIkxw7XJlZNjI94P0nvXG07LQXpOGukH5uHYxML5JgfCZNnI3YJ4mOHd3kuMlY0YP+49INqE7rmWHC1qi7q3gdSMNidH2GOk/Ajzw8+MgGdXXC45NoLzg5EIOTDDo2VvUVeIaemkHKQ3tPfw+nGc6cW67ljZuIIfc8zLUWBbupF4yj5B2GPU4pID3I9GEiGRbdRY+QsKP8JYkuNsZOGHR8P242wDF+8blBwPQPYjklU5SoZHg9yiBsdGS0kOFj8aUoSkNM1AjjIHYg/B8eMUJouSs+cgCo8G4EdWu2zkmPCUy49EJhplleVmySE/PEg0o+lWVjzBUg6Fhy25sdEQkkN+PAShLcZyzJmL0Ago5hpifqZgnxzyYxEQMxrUM97kR0MyoyHsOfZc3A+08uEeV47WoDCmC6d8XLn8OA6gGa21l9dPX/z+9ba20rVf0usg9wdrz3FD+QgBL9BdjkW7wdu3wmJpAbHqPlY662tcacSwdCNorKwXUyZCWMxoYcnRMVlg3gihKz9UjmYXAFyKkFYdfbdiVR7RlCE1o8UnR8d2aTFTpECNOXI0h199HEXKlJYmR8djOmS1slItnWQ5mufuIaaz7Nf/hHw5Wsju0rbRdBc8B4QcncgbEOSP+CJo0QGSo1HdoDqBY0ZDe1UWqjXxoJWPlRwbV4sQNC06oHJ0rqAIphYdrLFyA3LjTAAvEDo5NupFCLgWHQ45OjUUodCiwyRHh1cRIi06fHJssFhC58QGsRwdZEV4tejQy7GBYwm7Ext15NgTL0oZIfbUlGNP4ZfUvakvxz1QX3OAzBXlEAeBPj4XuUgOMURyiCGSQwyRHGKI5BBDJIcYIjnEEMkhhkgOMURyiCGSQwyRHGLI/xLSntnlrCLsAAAAAElFTkSuQmCC">
+<link rel="manifest" href="manifest.json">
+<script>window.PWA_KIT=true;</script>
+<title>Rink Soundboard</title>
+<meta name="description" content="A free one-tap soundboard for minor hockey games: intro, goal songs, whistle-break snippets and arena sounds.">
+<style>
+.spoff .spOnly{display:none!important}
+:root{
+  --bg:#06152e; --panel:#0d2448; --panel2:#13315f; --text:#f2f6ff; --muted:#9fb3d6;
+  --blue:#1f8fff; --red:#ff3b3b; --gold:#ffc53d; --green:#2fd27a; --purple:#9b6bff; --teal:#19c6c6; --orange:#ff8a3d;
+  --radius:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-user-select:none;user-select:none;overscroll-behavior:none}
+body{padding:calc(env(safe-area-inset-top) + 8px) 12px calc(env(safe-area-inset-bottom) + 110px)}
+header{display:flex;align-items:flex-end;gap:8px;margin-block-end:10px}  /* buttons line up with the team menu, below its label */
+#teamSel{display:block}
+header h1{font-size:20px;margin:0;flex:1;min-width:0}
+#teamSel{width:100%;background:var(--panel2);color:var(--text);border:0;border-radius:12px;height:44px;font-size:18px;font-weight:800;padding:0 34px 0 12px;-webkit-appearance:none;appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 18px) 19px,calc(100% - 12px) 19px;background-size:6px 6px;background-repeat:no-repeat;text-overflow:ellipsis}
+.iconbtn{background:var(--panel2);color:var(--text);border:0;border-radius:12px;min-width:44px;height:44px;font-size:18px;padding:0 10px;font-weight:600}
+.iconbtn.on{background:var(--gold);color:#222}
+.hero{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;margin-block-end:12px}
+.hero button{border:0;border-radius:20px;color:#fff;font-weight:800;letter-spacing:.5px;min-height:120px;font-size:24px;box-shadow:0 6px 0 rgba(0,0,0,.35);position:relative}
+.hero button:active,.tile:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(0,0,0,.35)}
+#introBtn{background:linear-gradient(160deg,#2a7bff,#0b3fa8)}
+#goalBtn{background:linear-gradient(160deg,#ff4b4b,#b30000);font-size:40px}
+.hero2{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;margin:-4px 0 12px}
+#goalQuiet{grid-column:2;border:2px solid #ff4b4b;background:rgba(255,75,75,.12);color:#fff;border-radius:14px;min-height:48px;font-size:16px;font-weight:700}
+#goalQuiet:active,#teamSongBtn:active{transform:translateY(2px)}
+#teamSongBtn{grid-column:1;grid-row:1;border:2px solid #2a7bff;background:rgba(42,123,255,.14);color:#fff;border-radius:14px;min-height:48px;font-size:16px;font-weight:700;line-height:1.1;padding:4px 6px}
+#teamSongBtn.empty{opacity:.55}
+#teamSongBtn small{display:block;font-size:11px;font-weight:500;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.editing #goalQuiet{opacity:.4}
+.hero small{display:block;font-size:12px;font-weight:500;opacity:.85;margin-block-start:4px}
+.hero .empty{opacity:.55}
+section{margin-block-end:14px}
+.sechead{display:flex;align-items:center;gap:8px;padding:6px 2px}
+.sechead h2{font-size:15px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:0;flex:1}
+.sechead .count{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.tile{border:0;border-radius:var(--radius);min-height:84px;padding:8px;color:#fff;font-weight:700;font-size:15px;line-height:1.15;box-shadow:0 5px 0 rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;position:relative;overflow:hidden;word-break:break-word}
+.tile .em{font-size:26px}
+.tile .meta{font-size:11px;font-weight:500;opacity:.8}
+.tile.playing{outline:4px solid var(--gold);outline-offset:-4px}
+.tile.add{background:transparent;border:2px dashed var(--panel2);color:var(--muted);box-shadow:none}
+.c-blue{background:#1d63c9}.c-red{background:#c62a2a}.c-gold{background:#b8860b}.c-green{background:#178a52}.c-purple{background:#6a3fc9}.c-teal{background:#0f8a8a}.c-orange{background:#c95a14}.c-gray{background:#3b4a66}
+.editing .tile:not(.add)::after{content:"✏️";position:absolute;inset-block-start:4px;inset-inline-end:6px;font-size:14px}
+#now{position:fixed;inset-inline:0;inset-block-end:0;background:rgba(9,25,55,.97);backdrop-filter:blur(8px);padding:10px 12px calc(env(safe-area-inset-bottom) + 10px);display:flex;align-items:center;gap:10px;border-block-start:1px solid var(--panel2)}
+#now .info{flex:1;min-width:0}
+#nowTitle{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nowTime{font-size:12px;color:var(--muted)}
+.bar{height:6px;background:var(--panel2);border-radius:3px;margin-block-start:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--gold)}
+#stopBtn{background:var(--red);color:#fff;border:0;border-radius:16px;min-width:96px;height:64px;font-size:20px;font-weight:800}
+.sechead{cursor:pointer}
+.sechead .chev{color:var(--muted);font-size:13px;width:14px;text-align:center}
+section.closed .grid{display:none}
+section.star-sec .sechead h2{color:var(--gold)}
+body.compact .grid{grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:6px}
+body.compact .tile{min-height:58px;font-size:13px;padding:6px 4px;gap:2px}
+body.compact .tile .em{font-size:18px}
+body.compact .tile .meta{font-size:10px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin:-2px 2px 10px;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i,.lgrow i{width:14px;height:14px;border-radius:50%;display:inline-block;flex:none}
+.lgrow{display:flex;align-items:center;gap:8px;margin-block-start:6px}
+.lgrow input{flex:1;padding:7px 10px!important;font-size:15px!important}
+#extendBtn{background:var(--panel2);color:var(--text);border:0;border-radius:16px;min-width:58px;height:64px;font-size:16px;font-weight:800}
+#extendBtn:disabled{opacity:.35}
+#helpDlg ul{padding-inline-start:18px;margin:6px 0;font-size:14px;line-height:1.45}
+#helpDlg p{font-size:14px;line-height:1.45;margin:6px 0}
+#helpDlg h4,#setDlg h4.gold{color:var(--gold)}
+.helpt{width:100%;border-collapse:collapse;font-size:13px;margin-block-start:6px}
+.helpt th,.helpt td{border-block-end:1px solid var(--panel2);padding:6px 4px;text-align:start;vertical-align:top}
+.helpt th{color:var(--gold);font-size:12px}
+.helpt td:last-child{white-space:nowrap;font-weight:700}
+#vol{width:70px;accent-color:var(--gold)}
+.welcome{background:var(--panel);border-radius:var(--radius);padding:12px 14px;margin-block-end:12px;font-size:14px;color:var(--muted);line-height:1.4}
+.welcome b{color:var(--text)}
+dialog{background:var(--panel);color:var(--text);border:0;border-radius:20px;width:min(94vw,440px);padding:16px}
+dialog{max-height:90vh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog h3{margin:0 0 10px}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+input[type=text],input[type=search],input[type=number],select{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--panel2);border-radius:10px;padding:10px;font-size:16px}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-block-start:14px}
+.btns button{flex:1;min-height:44px;border:0;border-radius:12px;font-weight:700;font-size:15px;background:var(--panel2);color:var(--text)}
+.btns .primary{background:var(--blue)}.btns .danger{background:#7a1a1a}
+.swatches{display:flex;gap:6px;flex-wrap:wrap}
+.swatches button{width:36px;height:36px;border-radius:50%;border:3px solid transparent}
+.swatches button.sel{border-color:#fff}
+.filename{font-size:13px;color:var(--gold);margin-block-start:4px;word-break:break-all}
+.toast{position:fixed;inset-inline:12px;inset-block-start:calc(env(safe-area-inset-top) + 10px);background:var(--gold);color:#222;font-weight:700;padding:10px 14px;border-radius:12px;opacity:0;transition:opacity .25s;pointer-events:none;text-align:center;z-index:9}
+.toast.show{opacity:1}
+.hint{font-size:12px;color:var(--muted);margin-block-start:4px}
+.check{display:flex;align-items:center;gap:8px;margin-block-start:10px;font-size:14px}
+.check input{width:22px;height:22px}
+.results{max-height:52vh;overflow:auto;display:flex;flex-direction:column;gap:6px;margin-block-start:10px}
+.result{display:flex;flex-direction:column;align-items:flex-start;text-align:start;background:var(--bg);color:var(--text);border:1px solid var(--panel2);border-radius:12px;padding:10px;font-size:15px;gap:2px}
+.result span{font-size:12px;color:var(--muted)}
+.result.added{border-color:#1ed760}
+h4{margin:18px 0 0;font-size:14px;text-transform:uppercase;letter-spacing:1px;color:#1ed760}
+.tile.add.sp{border-color:#1ed760;color:#1ed760}
+.mini{display:flex;gap:8px;align-items:center}.mini>input{flex:1}
+.mini button{min-height:44px;border:0;border-radius:12px;font-weight:700;background:var(--panel2);color:var(--text);padding:0 12px}
+/* ---------- bigger screens (iPad): one layout that scales ---------- */
+@media (min-width:700px){
+  body{padding-inline:20px}
+  header h1{font-size:22px}
+  #teamSel{height:52px;font-size:20px}
+  .iconbtn{min-width:52px;height:52px;font-size:20px}
+  .hero button{min-height:150px;font-size:30px}
+  #goalBtn{font-size:48px}
+  .hero small{font-size:14px}
+  #goalQuiet,#teamSongBtn{min-height:60px;font-size:18px}
+  #teamSongBtn small{font-size:13px}
+  .sechead h2{font-size:17px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+  .tile{min-height:104px;font-size:17px}
+  .tile .em{font-size:32px}
+  .tile .meta{font-size:12px}
+  .legend{font-size:14px}
+  #now{padding-inline:20px;gap:14px}
+  #nowTitle{font-size:18px}#nowTime{font-size:14px}
+  #stopBtn{min-width:140px;height:72px;font-size:24px}
+  #extendBtn{min-width:84px;height:72px;font-size:19px}
+  #vol{width:160px}
+  dialog{width:min(92vw,580px)}
+}
+/* wide screens (iPad landscape): big buttons stay pinned on the left, songs scroll on the right */
+@media (min-width:1000px){
+  .layout{display:grid;grid-template-columns:minmax(360px,32%) 1fr;gap:22px;align-items:start}
+  #heroCol{position:sticky;top:calc(env(safe-area-inset-top) + 8px)}
+  #heroCol .hero{grid-template-columns:1fr;gap:12px}
+  #heroCol .hero button{min-height:130px}
+  #heroCol #goalBtn{min-height:230px;font-size:56px}
+  #heroCol .hero2{grid-template-columns:1fr 1fr;margin-block-start:0}
+  #heroCol #teamSongBtn,#heroCol #goalQuiet{grid-column:auto;grid-row:auto;min-height:70px}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1><label for="teamSel" hidden>Team</label><select id="teamSel" aria-label="Team"></select></h1>
+  <button class="iconbtn" id="helpBtn" title="Help">❓</button>
+  <button class="iconbtn" id="wakeBtn" title="Keep screen on">☀️</button>
+  <button class="iconbtn" id="settingsBtn" title="Settings">⚙️</button>
+  <button class="iconbtn" id="editBtn">Edit</button>
+</header>
+
+<div class="welcome" id="welcome">
+  <b>Welcome!</b> The organ, crowd and horn buttons work right away. Tap <b>❓</b> for a quick guide. Tap <b>Edit</b> to set your Intro and GOAL songs and add songs from files on your phone, and set a <b>start time</b> so each snippet jumps straight to the good part.
+</div>
+
+<div class="layout"><div id="heroCol">
+<div class="hero">
+  <button id="introBtn">INTRO<small id="introSub">Not set</small></button>
+  <button id="goalBtn">🚨 GOAL! 🚨<small id="goalSub">Horn + goal song</small></button>
+</div>
+<div class="hero2"><button id="teamSongBtn">🎶 Team Song<small id="teamSongSub">Not set</small></button><button id="goalQuiet">🎵 Song only · no horn</button></div>
+</div><div id="boardCol">
+
+<div class="legend" id="legend"></div>
+<main id="board"></main>
+</div></div>
+
+<div id="now">
+  <div class="info">
+    <div id="nowTitle">Ready</div>
+    <div id="nowTime">Tap any button to play</div>
+    <div class="bar"><i id="nowBar"></i></div>
+  </div>
+  <input type="range" id="vol" min="0" max="1" step="0.05" value="1" aria-label="Volume">
+  <button id="extendBtn" title="Keep playing 15 more seconds" disabled>+15s</button>
+  <button id="stopBtn">STOP</button>
+</div>
+
+<input type="file" id="filePick" accept="audio/*,.mp3,.m4a,.aac,.wav" hidden>
+<input type="file" id="multiPick" accept="audio/*,.mp3,.m4a,.aac,.wav" multiple hidden>
+
+<dialog id="dlg">
+  <h3 id="dlgTitle">Edit button</h3>
+  <label for="fName">Button name</label>
+  <input type="text" id="fName" maxlength="30">
+  <div class="row">
+    <div id="emojiWrap"><label for="fEmoji">Emoji</label><input type="text" id="fEmoji" maxlength="4"></div>
+    <div id="secWrap"><label for="fSection">Group</label><select id="fSection"></select></div>
+  </div>
+  <div id="newSecWrap" hidden><label for="fNewSec">New group name</label><input type="text" id="fNewSec" maxlength="24"></div>
+  <div id="colorWrap"><label>Colour</label><div class="swatches" id="swatches"></div><div class="hint" id="colorMeaning"></div></div>
+  <div id="flagsWrap">
+    <div class="check"><input type="checkbox" id="fVocals"><label for="fVocals" style="margin:0;color:var(--text)">🎤 Has vocals (words)</label></div>
+    <div class="check"><input type="checkbox" id="fStar"><label for="fStar" style="margin:0;color:var(--text)">⭐ Show in Tonight (favourites at the top)</label></div>
+  </div>
+  <label>Song</label>
+  <div class="btns" style="margin:0"><button id="fSpBtn" class="spOnly">🎧 Pick from Spotify…</button><button id="fFileBtn">📁 Choose file…</button></div>
+  <div class="filename" id="fFileName">No song chosen</div>
+  <div class="row">
+    <div><label for="fStart">Start at (sec)</label><input type="number" id="fStart" min="0" step="0.5" inputmode="decimal"></div>
+    <div><label for="fLen">Play for (sec, 0 = all)</label><input type="number" id="fLen" min="0" step="1" inputmode="decimal"></div>
+  </div>
+  <div class="hint">Tip: tap Test, then nudge the start time until it lands right on the hook.</div>
+  <div class="btns">
+    <button id="fTest">▶ Test</button>
+    <button id="fLeft">◀ Move</button>
+    <button id="fRight">Move ▶</button>
+  </div>
+  <div class="btns">
+    <button class="danger" id="fDelete">Delete</button>
+    <button id="fCancel">Cancel</button>
+    <button class="primary" id="fSave">Save</button>
+  </div>
+</dialog>
+
+<input type="file" id="bkPick" accept=".json,application/json" hidden>
+<input type="file" id="linkPick" accept="audio/*,.mp3,.m4a,.aac,.wav" multiple hidden>
+<input type="file" id="fxPick" accept="audio/*,.mp3,.m4a,.aac,.wav" hidden>
+<dialog id="fxDlg">
+  <h3 id="fxTitle">Sound</h3>
+  <div class="hint" style="font-size:14px">Swap the built-in sound for a real recording (a goal horn, arena organ, crowd cheer…). Download a free one to your iPhone's Files app, then choose it here.</div>
+  <div class="filename" id="fxFile">Using the built-in sound</div>
+  <div class="hint" id="fxHornNote" hidden>This is also the horn that blasts when you tap GOAL.</div>
+  <div class="btns"><button class="primary" id="fxChoose">📁 Choose sound file…</button><button id="fxTest">▶ Test</button></div>
+  <div class="btns"><button class="danger" id="fxReset">Use built-in sound</button><button id="fxClose">Done</button></div>
+</dialog>
+
+<dialog id="helpDlg">
+  <h3>❓ How this soundboard works</h3>
+  <h4>The screen, top to bottom</h4>
+  <ul>
+    <li><b>Team menu</b>: switches the INTRO and GOAL songs. Everything else is shared by all teams.</li>
+    <li><b>INTRO</b>: your team's walk-out song. <b>🎶 Team Song</b> (under it): your team's own song. Both are per team, like GOAL.</li>
+    <li><b>🚨 GOAL!</b>: horn, then the goal song. <b>Song only · no horn</b> skips the horn (handy in a blowout).</li>
+    <li><b>⭐ Tonight</b>: your favourites for this game. Edit a button and tick ⭐ to put it here.</li>
+    <li><b>Groups</b>: songs sorted by <i>when</i> you play them. Tap a group's title to fold it away.</li>
+    <li><b>Organ &amp; Crowd / Horns &amp; FX</b>: instant sound effects.</li>
+    <li><b>Bottom bar</b>: what's playing, <b>+15s</b> to keep it going, <b>STOP</b> (fades out) and volume.</li>
+  </ul>
+  <h4>Groups and snippet lengths</h4>
+  <table class="helpt">
+    <thead><tr><th>Group</th><th>Play it when…</th><th>"Play for"</th></tr></thead>
+    <tbody>
+      <tr><td>⚡ Quick Whistle</td><td>Icing, offside, puck out of play</td><td>30s</td></tr>
+      <tr><td>⏱️ Long Break</td><td>Timeout, injury, goalie fix</td><td>45–60s</td></tr>
+      <tr><td>🔥 Pump-Up</td><td>Power play, tied game, last minute</td><td>20s</td></tr>
+      <tr><td>🚫 Penalty Box</td><td>The other team takes a penalty</td><td>10–15s</td></tr>
+      <tr><td>🧊 Between Periods</td><td>Warm-up, intermission, flood</td><td>0 (whole song)</td></tr>
+      <tr><td>🏆 Win</td><td>Final buzzer</td><td>0 (whole song)</td></tr>
+      <tr><td>🚨 GOAL song</td><td>Your team scores (start at the chorus)</td><td>15–20s</td></tr>
+      <tr><td>🎬 INTRO</td><td>Team takes the ice</td><td>30–60s</td></tr>
+      <tr><td>🎶 Team Song</td><td>Warm-up, intermission, after a win</td><td>0 (whole song)</td></tr>
+    </tbody>
+  </table>
+  <p><b>"Play for" is a maximum, not a target.</b> Set it a bit long and tap STOP when the ref drops the puck. It fades out, so it sounds on purpose. Songs you add to a group get that group's suggested length automatically.</p>
+  <h4>Colours</h4>
+  <div id="helpLegend"></div>
+  <p class="hint">Rename colours in ⚙️ Settings → Layout &amp; colours.</p>
+  <h4>Marks on buttons</h4>
+  <ul>
+    <li><b>🎤</b> has vocals. No mark means instrumental.</li>
+    <li><b>0:42 · 30s</b> starts at 0:42 and plays for up to 30 seconds. <b>full</b> plays the whole song.</li>
+    <li><b>⚠️ re-link song</b>: the song file is missing. Fix it in ⚙️ Settings → Re-link song files.</li>
+  </ul>
+  <h4>During the game</h4>
+  <ul>
+    <li>Whistle → tap a song (or 🔀 Random) → tap <b>STOP</b> when the puck drops.</li>
+    <li>Break running long? Tap <b>+15s</b>, or just tap another song.</li>
+    <li>Tap a playing song again to fade it out.</li>
+    <li>It's a kids' game: keep lyrics clean and set start times to clean parts.</li>
+    <li>Before puck drop: ☀️ keeps the screen on, Do Not Disturb on, test GOAL on the speaker.</li>
+  </ul>
+  <h4>Setting it up</h4>
+  <ul>
+    <li><b>Edit</b> → <b>Add song files</b> in any group (pick several at once).</li>
+    <li><b>Edit</b> → tap a button to set its name, emoji, group, colour, 🎤, ⭐, start time and length. Use <b>▶ Test</b> to find the hook.</li>
+    <li><b>Edit</b> → tap a built-in sound to swap in a real recording.</li>
+    <li>⚙️ Settings → <b>Save setup file</b> after big changes. Keep song files in one folder and don't rename them.</li>
+  </ul>
+  <h4>Sharing with a friend</h4>
+  <p>They open the same web link in Safari → Share → <b>Add to Home Screen</b>, then add their own songs. Songs stay on each phone. To copy your layout, send them your setup file. They tap Load setup file, then Re-link song files with the same song files.</p>
+  <div class="btns"><button class="primary" id="helpClose">Got it</button></div>
+</dialog>
+
+<dialog id="spDlg">
+  <h3>🎧 Find on Spotify</h3>
+  <input type="search" id="spQ" placeholder="Song or artist, or paste a Spotify link" autocomplete="off">
+  <div class="results" id="spResults"></div>
+  <div class="btns"><button class="primary" id="spClose">Done</button></div>
+</dialog>
+
+<dialog id="spBack">
+  <h3>Almost connected</h3>
+  <div class="hint" style="font-size:14px">Spotify sent you back to Safari instead of the Soundboard app. Copy this link, open the Soundboard from your Home Screen, then go to ⚙️ Settings → Spotify → <b>Paste login link</b>.</div>
+  <div class="filename" id="spBackUrl"></div>
+  <div class="btns"><button class="primary" id="spBackCopy">Copy link</button><button id="spBackClose">Close</button></div>
+</dialog>
+
+<dialog id="setDlg">
+  <h3>Settings <span style="font-size:12px;color:#1ed760;font-weight:600">v1.0</span></h3>
+  <div class="check"><input type="checkbox" id="sHorn"><label for="sHorn" style="margin:0;color:var(--text)">Blast goal horn with the goal song</label></div>
+  <div class="check"><input type="checkbox" id="sFade"><label for="sFade" style="margin:0;color:var(--text)">Fade out when stopping (song files only)</label></div>
+  <div class="check"><input type="checkbox" id="sBuiltins"><label for="sBuiltins" style="margin:0;color:var(--text)">Show built-in organ, crowd &amp; horn sounds</label></div>
+  <h4 class="gold">Layout &amp; colours</h4>
+  <div class="check"><input type="checkbox" id="sCompact"><label for="sCompact" style="margin:0;color:var(--text)">Compact buttons (fit more on screen)</label></div>
+  <div class="check"><input type="checkbox" id="sLegend"><label for="sLegend" style="margin:0;color:var(--text)">Show colour legend at the top</label></div>
+  <label>What each colour means (leave blank to hide it from the legend)</label>
+  <div id="legendEdit"></div>
+  <div class="btns"><button id="sAddGroups">➕ Add suggested groups</button><button id="sClearStars">Clear ⭐ Tonight</button></div>
+  <div class="hint">Suggested groups: Quick Whistle, Long Break, Pump-Up, Penalty Box, Between Periods, Win. Your existing groups and songs stay put. Move songs by editing a button and changing its group.</div>
+
+  <h4 style="color:var(--gold)">Teams</h4>
+  <div class="hint">Each team has its own Intro, GOAL and Team Song. Whistle-break songs and sounds are shared. Switch teams from the menu at the top.</div>
+  <label for="sTeam">Name of the current team</label>
+  <input type="text" id="sTeam" maxlength="24">
+  <div class="btns"><button id="sAddTeam">➕ Add team</button><button class="danger" id="sDelTeam">Delete this team</button></div>
+
+  <div class="spOnly">
+  <h4>Spotify</h4>
+  <div class="hint" id="spStatus" style="font-size:14px"></div>
+  <div id="spConfig">
+    <label for="sClient">Client ID (from developer.spotify.com)</label>
+    <input type="text" id="sClient" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <label>Redirect URI to add to your Spotify app</label>
+    <div class="mini"><div class="filename" id="sRedirect" style="flex:1"></div><button id="sCopyRedirect">Copy</button></div>
+    <div class="btns"><button class="primary" id="sConnect">Connect Spotify</button><button id="sDisconnect">Disconnect</button></div>
+    <label>Keep Spotify awake between songs</label>
+    <div class="hint">Plays a silent track on repeat between snippets so your iPhone doesn't put Spotify to sleep. Turn it on at warm-up.</div>
+    <div class="filename" id="sKeepName"></div>
+    <div class="btns"><button id="sKeepPick">Choose silent track…</button><button class="primary" id="sKeepStart">Wake Spotify now</button><button id="sKeepOff">Turn off</button></div>
+    <label for="sDevice">Play on</label>
+    <div class="mini"><select id="sDevice"></select><button id="sRefreshDev">↻</button></div>
+    <label for="sPaste">Paste login link (only if login came back in Safari)</label>
+    <div class="mini"><input type="text" id="sPaste" autocomplete="off" autocapitalize="off"><button id="sPasteBtn">Use</button></div>
+  </div>
+  </div>
+
+  <h4 style="color:var(--gold)">Storage</h4>
+  <div class="hint" id="storageNote" style="font-size:14px"></div>
+  <div class="btns"><button id="sProtect" hidden>🔒 Protect my songs</button></div>
+
+  <h4 style="color:var(--gold)">Backup &amp; restore</h4>
+  <div class="hint" style="font-size:14px">Your setup file remembers every button, group, team, start time, length, colour and sound — but not the music itself. Keep your song files in one folder (Files app or OneDrive). To restore: load the setup file, then re-link that folder's songs.</div>
+  <div class="hint" id="bkNote" style="font-size:14px;font-weight:700"></div>
+  <div class="btns"><button class="primary" id="bkSave">💾 Save setup file</button><button id="bkLoad">📂 Load setup file</button></div>
+  <div class="btns"><button id="bkLink">🔗 Re-link song files</button></div>
+  <div class="btns">
+    <button class="danger" id="sReset">Reset everything</button>
+    <button class="primary" id="sClose">Done</button>
+  </div>
+</dialog>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+'use strict';
+var $ = function(id){ return document.getElementById(id); };
+var COLORS = ['blue','red','gold','green','purple','teal','orange','gray'];
+var SWATCH = {blue:'#1d63c9',red:'#c62a2a',gold:'#b8860b',green:'#178a52',purple:'#6a3fc9',teal:'#0f8a8a',orange:'#c95a14',gray:'#3b4a66'};
+var DEFAULT_SECTIONS = ['Quick Whistle','Long Break','Pump-Up','Penalty Box','Between Periods','Win'];
+var SEC_LEN = {'Quick Whistle':30,'Whistle Breaks':30,'Long Break':50,'Pump-Up':20,'Penalty Box':12,'Between Periods':0,'Win':0};
+function secLen(sec){ return (sec in SEC_LEN) ? SEC_LEN[sec] : 20; }
+var DEFAULT_LEGEND = {red:'High energy', gold:'Clap-along / chant', blue:'Groove', green:'Instrumental', orange:'Fun / novelty', purple:'Organ & crowd', teal:'Sound effects', gray:'Not sorted yet'};
+var SPOTIFY_ON = false;   /* Spotify switched off for now — set to true to bring it back (all the code is still here) */
+var GOAL_DEFAULT = {};
+
+/* ---------- storage (IndexedDB, falls back to memory) ---------- */
+var mem = {kv:{}, files:{}}, db = null, persistent = false;
+function openDB(){
+  return new Promise(function(res){
+    try{
+      var r = indexedDB.open('rink-soundboard',1);
+      r.onupgradeneeded = function(){ r.result.createObjectStore('kv'); r.result.createObjectStore('files'); };
+      r.onsuccess = function(){ db = r.result; persistent = true; res(); };
+      r.onerror = function(){ res(); };
+    }catch(e){ res(); }
+  });
+}
+function idb(store, mode, fn){
+  return new Promise(function(res){
+    if(!db){ res(fn(null)); return; }
+    try{
+      var tx = db.transaction(store, mode), st = tx.objectStore(store), out = fn(st);
+      if(out && 'onsuccess' in out){ out.onsuccess = function(){ res(out.result); }; out.onerror = function(){ res(null); }; }
+      else { tx.oncomplete = function(){ res(out); }; tx.onerror = function(){ res(null); }; tx.onabort = function(){ res(null); }; }
+    }catch(e){ res(null); }
+  });
+}
+function kvGet(k){ return db ? idb('kv','readonly',function(s){ return s.get(k); }) : Promise.resolve(mem.kv[k]); }
+function kvSet(k,v){ if(!db){ mem.kv[k]=v; return Promise.resolve(); } return idb('kv','readwrite',function(s){ s.put(v,k); }); }
+function fileGet(k){ return db ? idb('files','readonly',function(s){ return s.get(k); }) : Promise.resolve(mem.files[k]); }
+function fileSet(k,v){ if(!db){ mem.files[k]=v; return Promise.resolve(true); } return idb('files','readwrite',function(s){ s.put(v,k); }).then(function(r){ return r !== null; }); }
+function fileDrop(k){ if(!k) return Promise.resolve(); var refs=allSlots().filter(function(x){ return x.file===k; }).length; return refs>1 ? Promise.resolve() : fileDel(k); }  /* keep files another button still uses */
+function fileDel(k){ if(!db){ delete mem.files[k]; return Promise.resolve(); } return idb('files','readwrite',function(s){ s.delete(k); }); }
+
+/* ---------- state ---------- */
+function newTeam(name, id, goalDefaults){
+  id = id || ('team' + Date.now().toString(36));
+  return {id:id, name:name,
+    intro:{id:id+'-intro', name:'Intro', src:'file', file:null, fileName:'', start:0, len:0},
+    goal:Object.assign({id:id+'-goal', name:'Goal Song', src:'file', file:null, fileName:'', start:0, len:30}, goalDefaults||{}),
+    song:{id:id+'-song', name:'Team Song', src:'file', file:null, fileName:'', start:0, len:0}};
+}
+function teamSlots(tm){                  /* team-specific songs: INTRO, GOAL, Team Song */
+  if(!tm.song) tm.song={id:tm.id+'-song', name:'Team Song', src:'file', file:null, fileName:'', start:0, len:0};
+  return [tm.intro, tm.goal, tm.song];
+}
+function T(){ return state.teams.find(function(t){ return t.id===state.activeTeam; }) || state.teams[0]; }
+var state = {
+  horn:true, fade:true, builtins:true, volume:1, spClientId:'', spDevice:'', spDeviceName:'', spKeepUri:'', spKeepName:'', fx:{}, compact:false, showLegend:true, legend:Object.assign({},DEFAULT_LEGEND), collapsed:{},
+  teams:[newTeam('My Team', 'team1', GOAL_DEFAULT)], activeTeam:'team1',
+  sections: DEFAULT_SECTIONS.slice(),
+  tiles: []
+};
+function save(){ return kvSet('state', JSON.parse(JSON.stringify(state))); }
+function uid(){ return 't' + Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
+function isSp(t){ return t.src==='spotify'; }
+function hasAudio(t){ return isSp(t) ? (SPOTIFY_ON && !!(t.uri||t.query)) : !!t.file; }
+function spStrip(){                    /* with Spotify off: Spotify Intro/GOAL become empty song slots; Spotify buttons are hidden */
+  if(SPOTIFY_ON) return;
+  state.teams.forEach(function(tm){ teamSlots(tm).forEach(function(x){ if(x.src==='spotify'){ x.src='file'; x.file=null; x.fileName=''; delete x.uri; delete x.query; delete x.trackName; delete x.artist; } }); });
+}
+function songLabel(t){ return isSp(t) ? '🎧 '+(t.trackName||t.query||'')+(t.artist?' – '+t.artist:'') : (t.fileName||''); }
+
+/* ---------- audio engine ---------- */
+var ctx = null, master = null;
+function setSession(type){ try{ if(navigator.audioSession) navigator.audioSession.type = type; }catch(e){} }
+function ac(){
+  if(!ctx){
+    var C = window.AudioContext || window.webkitAudioContext;
+    ctx = new C();
+    master = ctx.createGain(); master.gain.value = state.volume; master.connect(ctx.destination);
+  }
+  if(ctx.state !== 'running'){ ctx.resume(); }
+  return ctx;
+}
+var players = {};
+var current = null;   // {kind:'file'|'spotify', tile, p, start, len, timer, t0, pending}
+async function getPlayer(t){
+  var p = players[t.id];
+  if(p && p.fileKey === t.file) return p;
+  if(p){ try{ p.el.pause(); URL.revokeObjectURL(p.url); }catch(e){} }
+  var blob = await fileGet(t.file);
+  if(!blob) return null;
+  var el = new Audio(); el.preload = 'auto'; el.playsInline = true;
+  var url = URL.createObjectURL(blob); el.src = url;
+  var c = ac(), g = c.createGain();
+  try{ c.createMediaElementSource(el).connect(g); g.connect(master); }catch(e){}
+  p = players[t.id] = {el:el, gain:g, url:url, fileKey:t.file};
+  return p;
+}
+function waitMeta(el){
+  return new Promise(function(res){
+    if(el.readyState >= 1) return res();
+    var done = function(){ res(); };
+    el.addEventListener('loadedmetadata', done, {once:true});
+    setTimeout(done, 1500);
+    try{ el.load(); }catch(e){}
+  });
+}
+function stopMusic(fadeSec, keepSpotify){
+  if(!current) return;
+  var cur = current; current = null;
+  clearTimeout(cur.timer);
+  markPlaying(null);
+  if(cur.kind === 'spotify'){ if(!keepSpotify) spRest(); return; }
+  var p = cur.p, t = ac().currentTime;
+  if(fadeSec > 0){
+    p.gain.gain.cancelScheduledValues(t);
+    p.gain.gain.setValueAtTime(p.gain.gain.value, t);
+    p.gain.gain.linearRampToValueAtTime(0.0001, t + fadeSec);
+    fading = {c:cur, until:performance.now() + fadeSec*1000 - 100};
+    setTimeout(function(){ if(!current || current.p !== p){ p.el.pause(); if(!current && spKeepOn) spKeepAlive(); } }, fadeSec*1000 + 50);
+  } else { p.el.pause(); if(spKeepOn) setTimeout(function(){ if(!current) spKeepAlive(); }, 100); }
+}
+var fading = null;
+function extendPlay(){
+  var c = current;
+  if(!c && fading && fading.c.kind === 'file' && performance.now() < fading.until){   /* rescue a song that just started fading */
+    c = current = fading.c; fading = null;
+    var g = c.p.gain.gain, n = ac().currentTime; g.cancelScheduledValues(n); g.setValueAtTime(g.value, n); g.linearRampToValueAtTime(1, n + .25);
+    markPlaying(c.tile.id);
+  }
+  if(!c){ toast('Nothing playing'); return; }
+  if(c.kind !== 'file'){ toast('+15s works with song files'); return; }
+  if(!c.len){ toast('Already playing the whole song'); return; }
+  clearTimeout(c.timer);
+  var el = c.p.el, played = el.currentTime - c.start;
+  c.len = Math.max(c.len, played) + 15;
+  var remain = c.start + c.len - el.currentTime, fadeLen = Math.min(2, c.len/4);
+  c.timer = setTimeout(function(){ if(current === c) stopMusic(fadeLen); }, Math.max(0, remain - fadeLen)*1000);
+  toast('+15s · ' + fmt(remain) + ' left');
+}
+async function playTile(t, opts){
+  opts = opts || {};
+  ac();
+  if(!hasAudio(t)){ toast(t.fileName && !isSp(t) ? 'Song file missing — ⚙️ Settings → Re-link song files' : (editing ? 'Tap the button to choose a song' : 'No song yet — tap Edit to add one')); return; }
+  if(current && current.tile.id === t.id && !opts.restart){ stopMusic(state.fade ? 1 : 0); return; }
+  if(isSp(t)) return playSpotifyTile(t);
+  stopMusic(0.25);
+  setSession('playback');
+  var p = await getPlayer(t);
+  if(!p){ toast('Could not load that file — try re-adding it'); return; }
+  await waitMeta(p.el);
+  var now = ac().currentTime;
+  p.gain.gain.cancelScheduledValues(now);
+  p.gain.gain.setValueAtTime(1, now);
+  try{ p.el.currentTime = +t.start || 0; }catch(e){}
+  try{ await p.el.play(); }catch(e){ toast('Tap again to start audio'); return; }
+  var len = +t.len || 0;
+  var mine = current = {kind:'file', tile:t, p:p, start:+t.start||0, len:len};
+  markPlaying(t.id);
+  if(len > 0){
+    var fadeLen = Math.min(2, len/4);
+    mine.timer = setTimeout(function(){ if(current === mine) stopMusic(fadeLen); }, Math.max(0,(len - fadeLen))*1000);
+  }
+  p.el.onended = function(){ if(current === mine){ current = null; markPlaying(null); if(spKeepOn) spKeepAlive(); } };
+}
+async function playSpotifyTile(t){
+  if(!spReady()){ toast(spAvailable() ? 'Connect Spotify in ⚙️ Settings first' : 'Spotify works in the installed app — see the README'); return false; }
+  var wasSp = current && current.kind === 'spotify';
+  stopMusic(0.25, wasSp);
+  var mine = {kind:'spotify', tile:t, start:+t.start||0, len:+t.len||0, t0:performance.now(), pending:true};
+  current = mine; markPlaying(t.id);
+  var ok = false;
+  try{ ok = await spPlay(t, mine); }catch(e){ ok = false; spError(e); }
+  if(current !== mine){ if(ok && !(current && current.kind === 'spotify')) spRest(); return ok; }
+  if(!ok){ current = null; markPlaying(null); return false; }
+  mine.pending = false; mine.t0 = performance.now();
+  if(mine.len > 0) mine.timer = setTimeout(function(){ if(current === mine) stopMusic(0); }, mine.len*1000);
+  return true;
+}
+
+/* ---------- Spotify (remote-controls the Spotify app; PKCE login, no secret) ---------- */
+var SP = {token:null, exp:0, refresh:null, dev:null, devAt:0};
+var SCOPES = 'user-modify-playback-state user-read-playback-state';
+function spAvailable(){ return SPOTIFY_ON && persistent && window.isSecureContext && !!(window.crypto && crypto.subtle); }
+function spReady(){ return spAvailable() && !!state.spClientId && !!(SP.refresh || SP.token); }
+function spRedirect(){ var u = location.href.split(/[?#]/)[0]; if(/\/$/.test(u)) u += 'index.html'; return u; }
+function b64url(buf){ var s = '', a = new Uint8Array(buf); for(var i=0;i<a.length;i++) s += String.fromCharCode(a[i]); return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''); }
+function randStr(n){ var a = new Uint8Array(n); crypto.getRandomValues(a); return b64url(a); }
+async function spLogin(){
+  if(!state.spClientId){ toast('Enter your Spotify Client ID first'); return; }
+  var verifier = randStr(48), st = randStr(12);
+  var challenge = b64url(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)));
+  await kvSet('spPending', {verifier:verifier, state:st});
+  var q = new URLSearchParams({client_id:state.spClientId, response_type:'code', redirect_uri:spRedirect(),
+    code_challenge_method:'S256', code_challenge:challenge, state:st, scope:SCOPES});
+  location.href = 'https://accounts.spotify.com/authorize?' + q.toString();
+}
+async function spTokenReq(params){
+  var r = await fetch('https://accounts.spotify.com/api/token', {method:'POST',
+    headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(params)});
+  var j = {}; try{ j = await r.json(); }catch(e){}
+  if(!r.ok) throw new Error(j.error_description || j.error || ('login failed ('+r.status+')'));
+  SP.token = j.access_token; SP.exp = Date.now() + ((j.expires_in||3600) - 60)*1000;
+  if(j.refresh_token) SP.refresh = j.refresh_token;
+  await kvSet('sp', {token:SP.token, exp:SP.exp, refresh:SP.refresh});
+}
+async function spHandleRedirect(url){
+  var u = new URL(url), code = u.searchParams.get('code'), st = u.searchParams.get('state'), err = u.searchParams.get('error');
+  if(err) return 'error';
+  if(!code) return 'nocode';
+  var pend = await kvGet('spPending');
+  if(!pend || pend.state !== st || !state.spClientId) return 'nopending';
+  await spTokenReq({grant_type:'authorization_code', code:code, redirect_uri:spRedirect(), client_id:state.spClientId, code_verifier:pend.verifier});
+  await kvSet('spPending', null);
+  return 'ok';
+}
+async function spAccess(){
+  if(SP.token && Date.now() < SP.exp) return SP.token;
+  if(!SP.refresh) throw new Error('login');
+  try{ await spTokenReq({grant_type:'refresh_token', refresh_token:SP.refresh, client_id:state.spClientId}); }
+  catch(e){ SP.token = null; SP.refresh = null; await kvSet('sp', null); throw new Error('login'); }
+  return SP.token;
+}
+async function spApi(method, path, body, retried){
+  var tok = await spAccess();
+  var headers = {Authorization:'Bearer ' + tok};
+  if(body) headers['Content-Type'] = 'application/json';
+  var r = await fetch('https://api.spotify.com/v1' + path, {method:method, headers:headers, body:body ? JSON.stringify(body) : undefined});
+  if(r.status === 401 && !retried){ SP.exp = 0; return spApi(method, path, body, true); }
+  if(r.status === 429 && !retried){ await new Promise(function(res){ setTimeout(res, (+r.headers.get('Retry-After')||1)*1000); }); return spApi(method, path, body, true); }
+  var txt = await r.text(), j = null; try{ j = txt ? JSON.parse(txt) : {}; }catch(e){ j = {}; }
+  if(!r.ok){ var e = new Error((j && j.error && j.error.message) || ('Spotify error ' + r.status)); e.status = r.status; e.reason = j && j.error && j.error.reason; throw e; }
+  return j || {};
+}
+function artists(it){ return (it.artists||[]).map(function(a){ return a.name; }).join(', '); }
+async function spDevices(){ var j = await spApi('GET','/me/player/devices'); return j.devices || []; }
+async function spPickDevice(){
+  if(SP.dev && Date.now() - SP.devAt < 120000) return SP.dev;
+  var ds = await spDevices();
+  /* Only ever play on a device you picked, or on a phone. Never fall back to speakers (Alexa, Echo, TV) on its own. */
+  var byId = state.spDevice && ds.find(function(x){ return x.id === state.spDevice; });
+  var byName = !byId && state.spDeviceName && ds.find(function(x){ return x.name === state.spDeviceName; });
+  if(byName){ state.spDevice = byName.id; save(); }                       /* phone's ID changed: re-lock by name */
+  var d = byId || byName
+       || ds.find(function(x){ return x.type === 'Smartphone' && x.is_active; })
+       || ds.find(function(x){ return x.type === 'Smartphone'; })
+       || null;
+  SP.dev = d; SP.devAt = Date.now();
+  return d;
+}
+async function spResolve(t){
+  if(t.uri) return t.uri;
+  var j = await spApi('GET','/search?type=track&limit=5&q=' + encodeURIComponent(t.query));
+  var items = (j.tracks && j.tracks.items) || [];
+  if(!items.length) throw new Error('Could not find "' + t.query + '" on Spotify');
+  t.uri = items[0].uri; t.trackName = items[0].name; t.artist = artists(items[0]); delete t.query;
+  save(); render();
+  return t.uri;
+}
+function sleep(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+async function spNowDevice(){ try{ var pb = await spApi('GET','/me/player'); return (pb && pb.device) || null; }catch(e){ return null; } }
+async function spStartOn(d, uri, pos){
+  await spApi('PUT', '/me/player/play?device_id=' + encodeURIComponent(d.id), {uris:[uri], position_ms:pos});
+  if(state.spKeepUri) spApi('PUT', '/me/player/repeat?state=off&device_id=' + encodeURIComponent(d.id)).catch(function(){});
+  if(pos <= 0) return;
+  /* The iPhone Spotify app often ignores the start position, so seek explicitly and confirm it took */
+  await sleep(250);
+  for(var i = 0; i < 4; i++){
+    try{ await spApi('PUT', '/me/player/seek?position_ms=' + pos + '&device_id=' + encodeURIComponent(d.id)); }catch(e){}
+    await sleep(500);
+    var pb = null; try{ pb = await spApi('GET','/me/player'); }catch(e){}
+    if(pb && pb.item && pb.item.uri === uri && pb.progress_ms >= pos - 1500) return;
+  }
+}
+async function spPlay(t, mine){
+  var uri = await spResolve(t), pos = Math.round((+t.start||0)*1000);
+  for(var attempt = 0; attempt < 2; attempt++){
+    var d = await spPickDevice();
+    if(!d){ spNoDevice(); return false; }
+    try{
+      /* 1. If Spotify is currently pointed at another device (TV, Alexa...), pull it over to the phone first */
+      var on = await spNowDevice();
+      if(!on || on.id !== d.id){ await spApi('PUT','/me/player', {device_ids:[d.id], play:false}); await sleep(400); }
+      /* 2. Play on the phone explicitly */
+      await spStartOn(d, uri, pos);
+      if(mine) mine.dev = d.name;
+      /* 3. Check where it actually went; if Spotify bounced it elsewhere, drag it back */
+      spVerify(d, uri, pos, mine);
+      return true;
+    }catch(e){
+      if(e.status === 404 && attempt === 0){ SP.dev = null; continue; }
+      if(e.status === 404){ spNoDevice(); return false; }
+      throw e;
+    }
+  }
+  return false;
+}
+async function spVerify(d, uri, pos, mine){
+  for(var i = 0; i < 2; i++){
+    await sleep(1200);
+    if(mine && current !== mine) return;
+    var on = await spNowDevice();
+    if(!on || on.id === d.id) return;
+    try{
+      await spApi('PUT','/me/player', {device_ids:[d.id], play:true});
+      await sleep(400);
+      await spStartOn(d, uri, pos);
+      toast('Spotify jumped to ' + on.name + ' — pulled it back to ' + d.name);
+    }catch(e){ toast('Spotify is playing on ' + on.name + ' — open Spotify and pick This iPhone'); return; }
+  }
+}
+function spPause(){ if(spReady()) spApi('PUT','/me/player/pause').catch(function(){}); }
+/* iOS puts a paused Spotify to sleep within minutes, so between songs we play a silent track on repeat instead of pausing */
+var spKeepOn = false;
+function spKeepAlive(){
+  if(!spReady() || !state.spKeepUri){ spKeepOn = false; return Promise.resolve(false); }
+  spKeepOn = true;
+  return (async function(){
+    try{
+      var d = await spPickDevice(); if(!d) return false;
+      await spApi('PUT', '/me/player/play?device_id=' + encodeURIComponent(d.id), {uris:[state.spKeepUri]});
+      spApi('PUT', '/me/player/repeat?state=track&device_id=' + encodeURIComponent(d.id)).catch(function(){});
+      return true;
+    }catch(e){ return false; }
+  })();
+}
+function spRest(){ if(state.spKeepUri && spReady()) spKeepAlive(); else spPause(); }
+function spError(e){
+  var m = (e && e.message) || 'Spotify error';
+  if(m === 'login'){ toast('Spotify login expired — reconnect in ⚙️ Settings'); return; }
+  if(e.status === 403 && e.reason === 'PREMIUM_REQUIRED'){ toast('Spotify Premium is required'); return; }
+  if(m === 'Failed to fetch' || m === 'Load failed'){ toast('No internet — Spotify buttons need a signal'); return; }
+  toast(m);
+}
+function spNoDevice(){
+  if(confirm("Spotify on your phone is asleep (so it won't play on your speakers instead).\n\nOpen Spotify, play any song for a second, then come back and tap again.\n\nTip: turn on 'Keep Spotify awake' in Settings so this stops happening.\n\nOpen Spotify now?")){ location.href = 'spotify:'; }
+}
+
+/* ---------- built-in synth sounds ---------- */
+function env(g, t, a, peak, d){ g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(peak,t+a); g.gain.setValueAtTime(peak,t+Math.max(a,d-0.06)); g.gain.exponentialRampToValueAtTime(0.0001,t+d); }
+function organNote(freq, t, dur, vol){
+  var c = ac(), out = c.createGain(); out.connect(master);
+  env(out, t, 0.01, vol||0.18, dur);
+  [1,2,3,4,6].forEach(function(h,i){
+    var o = c.createOscillator(), g = c.createGain();
+    o.type='sine'; o.frequency.value = freq*h; g.gain.value = [1,.6,.4,.25,.15][i];
+    var lfo = c.createOscillator(), lg = c.createGain(); lfo.frequency.value = 6.5; lg.gain.value = freq*h*0.004;
+    lfo.connect(lg); lg.connect(o.frequency); lfo.start(t); lfo.stop(t+dur+.05);
+    o.connect(g); g.connect(out); o.start(t); o.stop(t+dur+.05);
+  });
+}
+function noiseBuf(){ var c=ac(); if(noiseBuf.b) return noiseBuf.b; var b=c.createBuffer(1,c.sampleRate*2,c.sampleRate),d=b.getChannelData(0); for(var i=0;i<d.length;i++) d[i]=Math.random()*2-1; return noiseBuf.b=b; }
+function noise(t, dur, type, freq, q, vol, attack){
+  var c=ac(), s=c.createBufferSource(), f=c.createBiquadFilter(), g=c.createGain();
+  s.buffer=noiseBuf(); s.loop=true; f.type=type; f.frequency.value=freq; f.Q.value=q||1;
+  s.connect(f); f.connect(g); g.connect(master); env(g,t,attack||0.002,vol,dur); s.start(t); s.stop(t+dur+.05); return {f:f,g:g};
+}
+function clap(t){ noise(t,0.12,'bandpass',1500,0.8,0.9); noise(t+0.012,0.10,'bandpass',1200,0.8,0.6); }
+function stomp(t){ var c=ac(),o=c.createOscillator(),g=c.createGain(); o.frequency.setValueAtTime(120,t); o.frequency.exponentialRampToValueAtTime(40,t+.25); o.connect(g); g.connect(master); env(g,t,.005,1,.3); o.start(t); o.stop(t+.35); noise(t,.08,'lowpass',400,1,.5); }
+function horn(t, dur, freqs, type, cutoff, vol){
+  var c=ac(), out=c.createGain(), f=c.createBiquadFilter(); f.type='lowpass'; f.frequency.value=cutoff; out.connect(master); f.connect(out);
+  out.gain.setValueAtTime(0.0001,t); out.gain.exponentialRampToValueAtTime(vol,t+.08); out.gain.setValueAtTime(vol,t+dur-.25); out.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+  freqs.forEach(function(fr){ [-4,0,4].forEach(function(det){ var o=c.createOscillator(); o.type=type; o.frequency.value=fr; o.detune.value=det; o.connect(f); o.start(t); o.stop(t+dur+.05); }); });
+}
+var N = function(n){ return 440*Math.pow(2,(n-69)/12); };
+var FX = {
+  charge:{name:'Charge!', em:'🎺', color:'purple', sec:'Organ & Crowd', dur:2.4, play:function(t){
+    [[67,0,.16],[72,.18,.16],[76,.36,.16],[79,.54,.4],[76,.98,.16],[79,1.16,1.1]].forEach(function(n){ organNote(N(n[0]),t+n[1],n[2]+.04,.16); organNote(N(n[0]-12),t+n[1],n[2]+.04,.08); });
+  }},
+  letsgo:{name:"Let's Go Clap", em:'👏', color:'purple', sec:'Organ & Crowd', dur:6.2, play:function(t){
+    for(var m=0;m<3;m++){ var b=t+m*2; [0,.3,.9,1.2,1.5].forEach(function(x){ clap(b+x); });
+      organNote(N(60),b,.25,.12); organNote(N(60),b+.3,.25,.12); organNote(N(64),b+.9,.2,.12); organNote(N(67),b+1.2,.2,.12); organNote(N(72),b+1.5,.35,.12); }
+  }},
+  buildup:{name:'Organ Build-Up', em:'🎹', color:'purple', sec:'Organ & Crowd', dur:4.2, play:function(t){
+    var x=0, step=.32; for(var i=0;i<14;i++){ organNote(N(55+i),t+x,step*.9,.14); organNote(N(43+i),t+x,step*.9,.07); x+=step; step=Math.max(.11,step*.88); }
+    [67,71,74,79].forEach(function(n){ organNote(N(n),t+x+.05,1.2,.11); });
+  }},
+  stomp:{name:'Stomp Stomp Clap', em:'🦶', color:'purple', sec:'Organ & Crowd', dur:6.6, play:function(t){
+    for(var i=0;i<4;i++){ var b=t+i*1.6; stomp(b); stomp(b+.4); clap(b+.8); }
+  }},
+  defense:{name:'De-Fense!', em:'🛡️', color:'purple', sec:'Organ & Crowd', dur:6.6, play:function(t){
+    for(var i=0;i<4;i++){ var b=t+i*1.6; organNote(N(48),b,.35,.16); organNote(N(52),b+.45,.5,.16); stomp(b); stomp(b+.45); }
+  }},
+  cheer:{name:'Crowd Cheer', em:'🙌', color:'teal', sec:'Horns & FX', dur:4, play:function(t){
+    var n=noise(t,4,'bandpass',1100,.6,.5,1.0); n.f.frequency.setValueAtTime(800,t); n.f.frequency.linearRampToValueAtTime(1400,t+1.5);
+    noise(t+.2,3.6,'highpass',2500,.5,.12,.8);
+  }},
+  horn:{name:'Goal Horn', em:'📯', color:'red', sec:'Horns & FX', dur:3.2, play:function(t){ horn(t,3.2,[N(43),N(47),N(50)],'sawtooth',1400,.35); }},
+  airhorn:{name:'Air Horn', em:'📣', color:'teal', sec:'Horns & FX', dur:1.9, play:function(t){
+    [0,.35,.7].forEach(function(x,i){ horn(t+x,i<2?.28:1.1,[N(70),N(74)],'sawtooth',3200,.22); });
+  }},
+  buzzer:{name:'Buzzer', em:'⏱️', color:'teal', sec:'Horns & FX', dur:1.5, play:function(t){ horn(t,1.5,[N(57),N(58)],'square',2200,.18); }},
+  drumroll:{name:'Drum Roll', em:'🥁', color:'teal', sec:'Horns & FX', dur:3.1, play:function(t){
+    for(var i=0;i<60;i++){ noise(t+i*.042,.05,'bandpass',1800,.7,.08+.25*i/60); }
+    noise(t+2.55,.6,'highpass',5000,.4,.5); stomp(t+2.55);
+  }},
+  whistle:{name:'Ref Whistle', em:'😤', color:'teal', sec:'Horns & FX', dur:.9, play:function(t){
+    var c=ac(),o=c.createOscillator(),g=c.createGain(),l=c.createOscillator(),lg=c.createGain();
+    o.frequency.value=2900; l.frequency.value=28; lg.gain.value=180; l.connect(lg); lg.connect(o.frequency);
+    o.connect(g); g.connect(master); env(g,t,.02,.15,.85); o.start(t); l.start(t); o.stop(t+.9); l.stop(t+.9);
+  }}
+};
+/* ---------- real recorded sounds (replace the synth ones) ---------- */
+var fxBuf = {}, fxSrcs = [];
+async function fxLoad(key){
+  var r = state.fx[key]; if(!r || !r.file) return null;
+  if(fxBuf[key] && fxBuf[key].file === r.file) return fxBuf[key].buf;
+  try{ var blob = await fileGet(r.file); if(!blob) return null;
+    var ab = await blob.arrayBuffer();
+    var buf = await new Promise(function(res, rej){ ac().decodeAudioData(ab, res, rej); });
+    fxBuf[key] = {file:r.file, buf:buf}; return buf;
+  }catch(e){ return null; }
+}
+function fxPreload(){ Object.keys(state.fx||{}).forEach(function(k){ fxLoad(k); }); }
+function fxReal(key){ var r = state.fx[key]; return !!(r && r.file); }
+function fxDur(key){ return (fxReal(key) && fxBuf[key] && fxBuf[key].file === state.fx[key].file) ? fxBuf[key].buf.duration : FX[key].dur; }
+async function fxPlay(key, delay){              /* plays the real file if set, else the built-in synth; returns length */
+  delay = delay || 0; var c = ac();
+  if(fxReal(key)){
+    var buf = await fxLoad(key);
+    if(buf){ var src = c.createBufferSource(), g = c.createGain(); src.buffer = buf; g.gain.value = 1;
+      src.connect(g); g.connect(master); src.start(c.currentTime + .02 + delay);
+      fxSrcs.push({src:src, g:g}); src.onended = function(){ fxSrcs = fxSrcs.filter(function(x){ return x.src !== src; }); };
+      return buf.duration; }
+  }
+  FX[key].play(c.currentTime + .03 + delay); return FX[key].dur;
+}
+function fxStopAll(){ fxSrcs.forEach(function(x){ try{ x.src.stop(); }catch(e){} }); fxSrcs = []; }
+function fxSession(spotifyInvolved){ setSession((spotifyInvolved || spKeepOn) ? 'ambient' : 'playback'); }
+function playFX(key){ fxSession(current && current.kind === 'spotify'); ac(); var f=FX[key]; fxPlay(key).then(function(d){ flash('fx-'+key, d); setNow(f.name, d); }); }
+
+/* ---------- goal & intro ---------- */
+function goal(quiet){
+  var g = T().goal, sp = isSp(g), useHorn = state.horn && !quiet;
+  var ready = sp ? (hasAudio(g) && spReady()) : !!g.file;
+  if(quiet && !ready){ toast('No goal song set yet — tap Edit, then GOAL'); return; }
+  if(useHorn || !ready){ fxSession(sp || (current && current.kind === 'spotify')); ac(); fxPlay('horn').then(function(d){ setNow('Goal Horn', d); }); }
+  if(ready){
+    if(sp){ playTile(g, {restart:true}); }                 /* Spotify's own start-up lag lines up with the horn */
+    else { stopMusic(0.2); setTimeout(function(){ playTile(g, {restart:true}); }, useHorn ? (fxReal('horn') ? Math.round(Math.min(fxDur('horn')*0.5, 2.5)*1000) : 1100) : 0); }
+  } else {
+    fxPlay('cheer', .4);
+    if(sp) toast(spAvailable() ? 'Connect Spotify in ⚙️ Settings for the goal song' : 'Goal song plays from Spotify in the installed app');
+  }
+}
+
+/* ---------- now playing UI ---------- */
+var fxNow = null;
+function setNow(title, dur){ fxNow = {title:title, end:performance.now()+dur*1000, dur:dur}; }
+function fmt(s){ s=Math.max(0,Math.floor(s)); return Math.floor(s/60)+':'+('0'+s%60).slice(-2); }
+function tick(){
+  var title='Ready', time='Tap any button to play', pct=0;
+  if(current && current.kind === 'spotify'){
+    title = '🎧 ' + (current.tile.trackName || current.tile.name);
+    if(current.pending){ time = 'Starting Spotify' + (SP.dev ? ' on ' + SP.dev.name : '') + '…'; }
+    else { var pos=(performance.now()-current.t0)/1000, tot=current.len;
+      time = fmt(current.start+pos) + (tot ? ' · ' + fmt(tot-pos) + ' left' : '') + (current.dev ? ' · on ' + current.dev : ''); pct = tot ? Math.min(100,pos/tot*100) : 0; }
+  } else if(current){
+    var el=current.p.el, p2=el.currentTime-current.start, tot2=current.len || (el.duration ? el.duration-current.start : 0);
+    title='▶ '+current.tile.name; time=fmt(p2)+(tot2?' / '+fmt(tot2):''); pct=tot2?Math.min(100,p2/tot2*100):0;
+  } else if(fxNow && performance.now()<fxNow.end){
+    title='🔊 '+fxNow.title; var rem=(fxNow.end-performance.now())/1000; time='Sound effect'; pct=100-rem/fxNow.dur*100;
+  }
+  $('extendBtn').disabled = !((current && current.kind==='file' && current.len) || (fading && performance.now() < fading.until));
+  $('nowTitle').textContent=title; $('nowTime').textContent=time; $('nowBar').style.width=pct+'%';
+  requestAnimationFrame(tick);
+}
+function markPlaying(id){
+  document.querySelectorAll('.tile.playing').forEach(function(e){ if(e.id.indexOf('fx-')!==0) e.classList.remove('playing'); });
+  if(id){ ['tile-','star-'].forEach(function(px){ var e=$(px+id); if(e) e.classList.add('playing'); }); }
+}
+function flash(elId, dur){ var e=$(elId); if(!e) return; e.classList.add('playing'); setTimeout(function(){ e.classList.remove('playing'); }, dur*1000); }
+var toastT; function toast(msg){ var t=$('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(function(){ t.classList.remove('show'); },2600); }
+
+/* ---------- render ---------- */
+var editing = false;
+function tileBtn(id, name, em, color, meta){
+  var b=document.createElement('button'); b.className='tile c-'+(color||'blue'); b.id=id;
+  b.innerHTML='<span class="em"></span><span class="nm"></span>'+(meta?'<span class="meta"></span>':'');
+  b.querySelector('.em').textContent=em||'🎵'; b.querySelector('.nm').textContent=name;
+  if(meta) b.querySelector('.meta').textContent=meta;
+  return b;
+}
+function sectionEl(title, count){
+  var s=document.createElement('section'); s.innerHTML='<div class="sechead"><span class="chev"></span><h2></h2><span class="count"></span></div><div class="grid"></div>';
+  s.querySelector('h2').textContent=title; s.querySelector('.count').textContent=count?count+'':'';
+  var closed=!!state.collapsed[title]; s.classList.toggle('closed', closed); s.querySelector('.chev').textContent=closed?'▸':'▾';
+  s.querySelector('.sechead').addEventListener('click', function(){
+    if(state.collapsed[title]) delete state.collapsed[title]; else state.collapsed[title]=true;
+    var c=!!state.collapsed[title]; s.classList.toggle('closed', c); s.querySelector('.chev').textContent=c?'▸':'▾'; save(); });
+  return s;
+}
+function tileMeta(t){
+  if(!hasAudio(t)) return t.fileName && !isSp(t) ? '⚠️ re-link song' : 'no song';
+  var timing = (t.start ? fmt(t.start)+' · ' : '') + (t.len ? t.len+'s' : 'full');
+  return (t.vocals ? '🎤 ' : '') + (isSp(t) ? 'Spotify · ' : '') + timing;
+}
+function songTile(t, prefix){
+  var b=tileBtn(prefix+t.id, t.name, t.emoji, t.color, tileMeta(t));
+  b.addEventListener('click', function(){ editing ? openEditor(t) : playTile(t); });
+  if(current && current.tile.id===t.id) b.classList.add('playing');
+  return b;
+}
+function drawLegend(){
+  var el=$('legend'); el.innerHTML=''; var any=false;
+  COLORS.forEach(function(c){ var l=(state.legend[c]||'').trim(); if(!l) return; any=true;
+    var sp=document.createElement('span'), i=document.createElement('i'); i.style.background=SWATCH[c]; sp.appendChild(i); sp.appendChild(document.createTextNode(l)); el.appendChild(sp); });
+  el.style.display = (state.showLegend && any) ? '' : 'none';
+  var h=$('helpLegend'); h.innerHTML='';
+  COLORS.forEach(function(c){ var l=(state.legend[c]||'').trim(); if(!l) return;
+    var r=document.createElement('div'); r.className='lgrow'; var i=document.createElement('i'); i.style.background=SWATCH[c]; r.appendChild(i); r.appendChild(document.createTextNode(l)); h.appendChild(r); });
+  if(!h.childNodes.length) h.textContent='No colour meanings set yet.';
+}
+function heroSub(t, emptyEdit, emptyPlay){
+  if(!hasAudio(t)) return editing ? emptyEdit : emptyPlay;
+  var lbl = isSp(t) ? (t.trackName||t.query) : t.fileName;
+  if(isSp(t) && !spReady()) lbl += ' (connect Spotify)';
+  return lbl;
+}
+function render(){
+  document.body.classList.toggle('editing', editing); document.body.classList.toggle('spoff', !SPOTIFY_ON); document.body.classList.toggle('compact', !!state.compact); drawLegend();
+  $('editBtn').textContent = editing ? 'Done' : 'Edit'; $('editBtn').classList.toggle('on', editing);
+  drawTeams();
+  $('introSub').textContent = heroSub(T().intro, 'Tap to choose a song', 'Not set');
+  $('introBtn').classList.toggle('empty', !hasAudio(T().intro));
+  $('teamSongSub').textContent = heroSub(teamSlots(T())[2], 'Tap to choose a song', 'Not set');
+  $('teamSongBtn').classList.toggle('empty', !hasAudio(T().song));
+  $('goalSub').textContent = (state.horn ? 'Horn + ' : '') + heroSub(T().goal, 'goal song (tap to set)', 'cheer');
+  $('welcome').hidden = state.tiles.length>0 && hasAudio(T().goal) && (!isSp(T().goal) || spReady());
+  var board=$('board'); board.innerHTML='';
+  var stars = state.tiles.filter(function(t){ return t.star && (SPOTIFY_ON || !isSp(t)); });
+  if(stars.length){
+    var ss=sectionEl('⭐ Tonight', stars.length), sg=ss.querySelector('.grid'); ss.classList.add('star-sec');
+    if(stars.length>1 && !editing){ var sr=tileBtn('rand-star','Random','🔀','gray'); sr.addEventListener('click',function(){ playTile(stars[Math.floor(Math.random()*stars.length)],{restart:true}); }); sg.appendChild(sr); }
+    stars.forEach(function(t){ sg.appendChild(songTile(t,'star-')); });
+    board.appendChild(ss);
+  }
+  var secs = state.sections.slice();
+  state.tiles.forEach(function(t){ if(secs.indexOf(t.section)<0) secs.push(t.section); });
+  secs.forEach(function(sec, i){
+    var tiles = state.tiles.filter(function(t){ return t.section===sec && (SPOTIFY_ON || !isSp(t)); });
+    if(!tiles.length && !editing && i>0) return;
+    var s=sectionEl(sec, tiles.length), g=s.querySelector('.grid');
+    if(tiles.length>1 && !editing){
+      var r=tileBtn('rand-'+i,'Random','🔀','gray'); r.addEventListener('click',function(){ playTile(tiles[Math.floor(Math.random()*tiles.length)],{restart:true}); }); g.appendChild(r);
+    }
+    tiles.forEach(function(t){ g.appendChild(songTile(t,'tile-')); });
+    if(editing || (i===0 && !tiles.length)){
+      if(SPOTIFY_ON){ var a2=tileBtn('addsp-'+i,'Add from Spotify','🎧','gray'); a2.className='tile add sp';
+      a2.addEventListener('click', function(){ openSpSearch('add', sec); }); g.appendChild(a2); }
+      var a=tileBtn('add-'+i,'Add song files','📁','gray'); a.className='tile add';
+      a.addEventListener('click', function(){ addSection=sec; $('multiPick').click(); }); g.appendChild(a);
+    }
+    board.appendChild(s);
+  });
+  if(state.builtins){
+    ['Organ & Crowd','Horns & FX'].forEach(function(sec){
+      var s=sectionEl(sec), g=s.querySelector('.grid');
+      Object.keys(FX).forEach(function(k){ var f=FX[k]; if(f.sec!==sec) return;
+        var b=tileBtn('fx-'+k, f.name, f.em, f.color, fxReal(k) ? '🎙️ Real sound' : (editing ? 'Built-in · tap to swap' : '')); b.addEventListener('click', function(){ if(editing) openFx(k); else playFX(k); }); g.appendChild(b); });
+      board.appendChild(s);
+    });
+  }
+}
+
+/* ---------- editor ---------- */
+var editT=null, pendingFile=null, pendingSp=null, editColor='blue', addSection=null;
+function isSpecial(t){ return t===T().intro || t===T().goal || t===T().song; }
+function openEditor(t){
+  editT=t; pendingFile=null; pendingSp=null; var special = isSpecial(t);
+  $('dlgTitle').textContent = special ? 'Set '+t.name : 'Edit button';
+  $('fName').value=t.name; $('fName').disabled=special;
+  $('fEmoji').value=t.emoji||'';
+  $('emojiWrap').hidden=special; $('secWrap').hidden=special; $('colorWrap').hidden=special; $('flagsWrap').hidden=special; $('fVocals').checked=!!t.vocals; $('fStar').checked=!!t.star; $('newSecWrap').hidden=true;
+  var sel=$('fSection'); sel.innerHTML='';
+  var secs=state.sections.slice(); if(t.section && secs.indexOf(t.section)<0) secs.push(t.section);
+  secs.concat(['+ New group…']).forEach(function(s){ var o=document.createElement('option'); o.textContent=s; o.value=s; sel.appendChild(o); });
+  sel.value=t.section||secs[0];
+  editColor=t.color||'blue'; drawSwatches();
+  $('fFileName').textContent=hasAudio(t) ? songLabel(t) : 'No song chosen';
+  $('fStart').value=t.start||0; $('fLen').value=t.len||0;
+  $('fDelete').hidden=special; $('fLeft').hidden=special; $('fRight').hidden=special;
+  $('dlg').showModal();
+}
+function drawSwatches(){
+  var w=$('swatches'); w.innerHTML=''; var m=(state.legend[editColor]||'').trim();
+  $('colorMeaning').textContent = m ? 'This colour means: '+m : 'No meaning set for this colour (⚙️ Settings → Layout & colours)';
+  COLORS.forEach(function(c){ var b=document.createElement('button'); b.style.background=SWATCH[c]; b.className=c===editColor?'sel':''; b.setAttribute('aria-label',c);
+    b.addEventListener('click',function(e){ e.preventDefault(); editColor=c; drawSwatches(); }); w.appendChild(b); });
+}
+function autoName(n){ if(editT && !isSpecial(editT) && (!$('fName').value || $('fName').value==='Song')) $('fName').value=n.slice(0,30); }
+async function storeFile(file){
+  var key='f'+uid();
+  if(!(await fileSet(key, file))){ var e=new Error('full'); e.full=true; throw e; }
+  protectStorage();
+  return key;
+}
+function fullMsg(){ toast('Phone storage is full — free up space on your iPhone, then try again'); }
+
+/* ---------- storage protection + meter ---------- */
+var protectedState = null;   // true / false / null (unknown)
+async function protectStorage(){
+  try{
+    if(!navigator.storage || !navigator.storage.persisted) return protectedState;
+    protectedState = await navigator.storage.persisted();
+    if(!protectedState && navigator.storage.persist) protectedState = await navigator.storage.persist();
+  }catch(e){}
+  return protectedState;
+}
+function fmtBytes(b){ if(b >= 1e9) return (b/1e9).toFixed(1)+' GB'; if(b >= 1e6) return Math.round(b/1e6)+' MB'; return Math.max(1,Math.round(b/1e3))+' KB'; }
+function songCount(){
+  var n = state.tiles.filter(function(t){ return !isSp(t) && t.file; }).length;
+  state.teams.forEach(function(tm){ teamSlots(tm).forEach(function(x){ if(x.file) n++; }); });
+  Object.keys(state.fx||{}).forEach(function(k){ if(state.fx[k].file) n++; });
+  return n;
+}
+async function drawStorage(){
+  var box = $('storageNote');
+  if(!persistent){ box.textContent = 'Preview mode: songs are kept only until you close this page. Install the app on your phone to keep them.'; $('sProtect').hidden = true; return; }
+  var n = songCount(), line = n + (n===1 ? ' song file' : ' song files') + ' saved on this phone';
+  try{ if(navigator.storage && navigator.storage.estimate){ var est = await navigator.storage.estimate();
+    line += ' · ' + fmtBytes(est.usage||0) + ' used' + (est.quota ? ' (room for up to about ' + fmtBytes(est.quota) + ')' : ''); } }catch(e){}
+  var p = await protectStorage();
+  box.innerHTML = '<div></div><div style="margin-block-start:4px;font-weight:700"></div>';
+  box.firstChild.textContent = line;
+  box.lastChild.textContent = p === true ? '🔒 Protected: the iPhone won\'t delete your songs when space runs low'
+                            : p === false ? '⚠️ Not protected yet: the iPhone could delete your songs if it runs very low on space'
+                            : 'Protection status unavailable on this device';
+  box.lastChild.style.color = p === true ? '#2fd27a' : p === false ? 'var(--gold)' : 'var(--muted)';
+  $('sProtect').hidden = p !== false;
+}
+async function commitEditor(){
+  var t=editT; if(!t) return;
+  if(pendingFile){
+    var nk; try{ nk=await storeFile(pendingFile); }catch(err){ fullMsg(); return false; }   /* save new song before removing the old one */
+    if(t.file) await fileDrop(t.file);
+    t.file=nk; t.fileName=pendingFile.name; t.src='file'; delete t.uri; delete t.query;
+  } else if(pendingSp){
+    if(t.file){ await fileDrop(t.file); t.file=null; t.fileName=''; }
+    t.src='spotify'; t.uri=pendingSp.uri; t.trackName=pendingSp.trackName; t.artist=pendingSp.artist; delete t.query;
+  }
+  if(!isSpecial(t)){
+    t.name=$('fName').value.trim()||'Song'; t.emoji=$('fEmoji').value.trim()||'🎵'; t.color=editColor; t.vocals=$('fVocals').checked; t.star=$('fStar').checked;
+    var sec=$('fSection').value;
+    if(sec==='+ New group…'){ sec=$('fNewSec').value.trim()||'My Group'; if(state.sections.indexOf(sec)<0) state.sections.push(sec); }
+    t.section=sec;
+  }
+  t.start=Math.max(0,parseFloat($('fStart').value)||0); t.len=Math.max(0,parseFloat($('fLen').value)||0);
+  await save(); render();
+}
+function moveTile(dir){
+  var i=state.tiles.indexOf(editT); if(i<0) return;
+  var sameSec=state.tiles.map(function(t,ix){return ix;}).filter(function(ix){ return state.tiles[ix].section===editT.section; });
+  var pos=sameSec.indexOf(i), j=sameSec[pos+dir]; if(j===undefined) return;
+  var tmp=state.tiles[j]; state.tiles[j]=editT; state.tiles[i]=tmp; save(); render(); toast('Moved');
+}
+
+/* ---------- Spotify search ---------- */
+var spMode='add', spSection=null, spT=null;
+function openSpSearch(mode, section, prefill){
+  if(!spReady()){ toast(spAvailable() ? 'Connect Spotify in ⚙️ Settings first' : 'Spotify works in the installed app — see the README'); return; }
+  spMode=mode; spSection=section; $('spQ').value=prefill||'';
+  if(prefill) setTimeout(spSearch, 50);
+  $('spResults').innerHTML='<div class="hint">Search for a song, or paste a Spotify song link (Share → Copy Song Link).</div>';
+  $('spDlg').showModal(); setTimeout(function(){ $('spQ').focus(); }, 60);
+}
+async function spSearch(){
+  var q=$('spQ').value.trim(); if(!q) return;
+  var box=$('spResults'); box.innerHTML='<div class="hint">Searching…</div>';
+  try{
+    var items, m=q.match(/track[\/:]([A-Za-z0-9]{22})/);
+    if(m){ items=[await spApi('GET','/tracks/'+m[1])]; }
+    else { var j=await spApi('GET','/search?type=track&limit=15&q='+encodeURIComponent(q)); items=(j.tracks&&j.tracks.items)||[]; }
+    if($('spQ').value.trim()!==q) return;
+    box.innerHTML='';
+    if(!items.length){ box.innerHTML='<div class="hint">No songs found.</div>'; return; }
+    items.forEach(function(it){
+      var row=document.createElement('button'); row.className='result'; row.innerHTML='<b></b><span></span>';
+      row.querySelector('b').textContent=it.name; row.querySelector('span').textContent=artists(it)+' · '+fmt((it.duration_ms||0)/1000);
+      row.addEventListener('click', function(e){ e.preventDefault(); pickSp(it,row); }); box.appendChild(row);
+    });
+  }catch(e){ box.innerHTML=''; spError(e); }
+}
+async function pickSp(it,row){
+  var info={uri:it.uri, trackName:it.name, artist:artists(it)};
+  if(spMode==='keep'){
+    state.spKeepUri=info.uri; state.spKeepName=info.trackName+' – '+info.artist+' ('+fmt((it.duration_ms||0)/1000)+')';
+    await save(); $('spDlg').close(); fillSettings(); spKeepAlive(); toast('Keep-awake on 🤫 — check it is actually silent!'); return;
+  }
+  if(spMode==='pick'){
+    pendingSp=info; pendingFile=null; $('fFileName').textContent='🎧 '+info.trackName+' – '+info.artist; autoName(it.name);
+    $('spDlg').close(); return;
+  }
+  state.tiles.push({id:uid(), name:it.name.slice(0,30), emoji:'🎧', color:'green', section:spSection||state.sections[0],
+    src:'spotify', uri:info.uri, trackName:info.trackName, artist:info.artist, file:null, start:0, len:20});
+  await save(); render(); row.classList.add('added'); row.querySelector('span').textContent='✓ Added — set its start time in Edit';
+}
+$('spQ').addEventListener('input', function(){ clearTimeout(spT); spT=setTimeout(spSearch, 450); });
+$('spClose').addEventListener('click', function(e){ e.preventDefault(); $('spDlg').close(); });
+
+/* ---------- teams ---------- */
+function drawTeams(){
+  var sel=$('teamSel'); sel.innerHTML='';
+  state.teams.forEach(function(tm){ var o=document.createElement('option'); o.value=tm.id; o.textContent='🏒 '+tm.name; sel.appendChild(o); });
+  var add=document.createElement('option'); add.value='__add'; add.textContent='➕ Add a team…'; sel.appendChild(add);
+  sel.value=T().id;
+}
+async function addTeam(){
+  var name=(prompt('New team name?')||'').trim().slice(0,24);
+  if(!name){ drawTeams(); return false; }
+  var tm=newTeam(name); state.teams.push(tm); state.activeTeam=tm.id;
+  await save(); render(); toast(name+' added — tap Edit to set its Intro and GOAL songs'); return true;
+}
+async function switchTeam(id){
+  if(id===state.activeTeam) return;
+  if(current && teamSlots(T()).indexOf(current.tile)>=0) stopMusic(0.5);
+  state.activeTeam=id; await save(); render(); toast('Now playing for '+T().name);
+}
+$('teamSel').addEventListener('change', function(e){ if(e.target.value==='__add') addTeam(); else switchTeam(e.target.value); });
+
+/* ---------- wiring ---------- */
+$('introBtn').addEventListener('click', function(){ editing ? openEditor(T().intro) : playTile(T().intro); });
+$('goalBtn').addEventListener('click', function(){ editing ? openEditor(T().goal) : goal(); });
+$('teamSongBtn').addEventListener('click', function(){ editing ? openEditor(teamSlots(T())[2]) : playTile(T().song); });
+$('goalQuiet').addEventListener('click', function(){ editing ? openEditor(T().goal) : goal(true); });
+$('stopBtn').addEventListener('click', function(){ fxStopAll(); stopMusic(state.fade?1.2:0); });
+$('vol').addEventListener('input', function(e){ state.volume=+e.target.value; if(master) master.gain.value=state.volume; });
+$('vol').addEventListener('change', save);
+$('editBtn').addEventListener('click', function(){ editing=!editing; render(); });
+$('fFileBtn').addEventListener('click', function(e){ e.preventDefault(); $('filePick').click(); });
+$('fSpBtn').addEventListener('click', function(e){ e.preventDefault(); openSpSearch('pick'); });
+$('filePick').addEventListener('change', function(e){ var f=e.target.files[0]; if(!f) return; pendingFile=f; pendingSp=null; $('fFileName').textContent=f.name;
+  autoName(f.name.replace(/\.[^.]+$/,'')); e.target.value=''; });
+$('fSection').addEventListener('change', function(e){ $('newSecWrap').hidden = e.target.value!=='+ New group…'; });
+$('fSave').addEventListener('click', async function(e){ e.preventDefault(); if((await commitEditor())===false) return; $('dlg').close(); });
+$('fCancel').addEventListener('click', function(e){ e.preventDefault(); stopMusic(0); $('dlg').close(); });
+$('fTest').addEventListener('click', async function(e){ e.preventDefault();
+  var src = pendingFile ? 'file' : pendingSp ? 'spotify' : (editT.src||'file');
+  var tmp={id:'__test', name:'Test: '+($('fName').value||editT.name), src:src, start:parseFloat($('fStart').value)||0, len:parseFloat($('fLen').value)||0};
+  if(src==='file'){
+    tmp.file=editT.file;
+    if(pendingFile){ await fileSet('__pending',pendingFile); tmp.file='__pending'; delete players.__test; }
+  } else {
+    var s = pendingSp || editT; tmp.uri=s.uri; tmp.query=editT.query; tmp.trackName=s.trackName; tmp.artist=s.artist;
+  }
+  if(!hasAudio(tmp)){ toast('Choose a song first'); return; }
+  playTile(tmp,{restart:true}); });
+$('fLeft').addEventListener('click', function(e){ e.preventDefault(); moveTile(-1); });
+$('fRight').addEventListener('click', function(e){ e.preventDefault(); moveTile(1); });
+$('fDelete').addEventListener('click', async function(e){ e.preventDefault();
+  if(!confirm('Delete "'+editT.name+'"?')) return;
+  if(editT.file) await fileDrop(editT.file); state.tiles=state.tiles.filter(function(t){ return t!==editT; }); await save(); $('dlg').close(); render(); });
+$('multiPick').addEventListener('change', async function(e){
+  var files=[].slice.call(e.target.files); e.target.value='';
+  var added=0;
+  for(var i=0;i<files.length;i++){ var f=files[i], key;
+    try{ key=await storeFile(f); }catch(err){ if(err.full){ await save(); render(); toast(added+' added — phone storage is full, '+(files.length-added)+' not added'); return; } continue; }
+    state.tiles.push({id:uid(), name:f.name.replace(/\.[^.]+$/,'').slice(0,30), emoji:'🎵', color:'gray',
+      section:addSection||state.sections[0], src:'file', file:key, fileName:f.name, start:0, len:secLen(addSection||state.sections[0])}); added++; }
+  await save(); render(); if(added) toast(added+' added — tap one in Edit mode to set its start time');
+});
+
+/* settings */
+async function loadDevices(){
+  var sel=$('sDevice'); sel.innerHTML='<option value="">Auto: this iPhone (never speakers)</option>';
+  if(spReady()){
+    try{ (await spDevices()).forEach(function(d){ var o=document.createElement('option'); o.value=d.id; o.textContent=d.name+' ('+d.type+')'; sel.appendChild(o); }); }
+    catch(e){ spError(e); }
+  }
+  if(state.spDevice && !sel.querySelector('option[value="'+state.spDevice+'"]')){ var o2=document.createElement('option'); o2.value=state.spDevice; o2.textContent=(state.spDeviceName||'Saved device')+' (asleep)'; sel.appendChild(o2); }
+  sel.value=state.spDevice||'';
+}
+function spStatusText(){
+  if(!spAvailable()) return 'Spotify works in the installed version of the app (see the README). This preview can only play files and built-in sounds.';
+  if(spReady()) return 'Connected ✓ — Spotify buttons control the Spotify app on this phone.';
+  return 'Not connected. Paste your Client ID, add the redirect URI below to your Spotify app, then tap Connect.';
+}
+function fillSettings(){
+  $('sHorn').checked=state.horn; $('sFade').checked=state.fade; $('sBuiltins').checked=state.builtins; $('sCompact').checked=!!state.compact; $('sLegend').checked=!!state.showLegend; drawLegendEdit(); $('sTeam').value=T().name; $('sDelTeam').hidden=state.teams.length<2;
+  $('spStatus').textContent=spStatusText(); $('spConfig').hidden=!spAvailable();
+  $('sClient').value=state.spClientId||''; $('sKeepName').textContent=state.spKeepUri ? '🤫 '+state.spKeepName : 'Off — no silent track chosen'; $('sKeepOff').hidden=!state.spKeepUri; $('sKeepStart').hidden=!state.spKeepUri; $('sRedirect').textContent=spRedirect(); $('sPaste').value='';
+  drawStorage(); drawBackup();
+}
+$('settingsBtn').addEventListener('click', function(){ fillSettings(); loadDevices(); $('setDlg').showModal(); });
+$('sClose').addEventListener('click', async function(e){ e.preventDefault();
+  state.horn=$('sHorn').checked; state.fade=$('sFade').checked; state.builtins=$('sBuiltins').checked; state.compact=$('sCompact').checked; state.showLegend=$('sLegend').checked; T().name=$('sTeam').value.trim()||'Team';
+  state.spClientId=$('sClient').value.trim();
+  await save(); $('setDlg').close(); render(); });
+$('sCopyRedirect').addEventListener('click', function(e){ e.preventDefault();
+  try{ navigator.clipboard.writeText(spRedirect()).then(function(){ toast('Redirect URI copied'); }, function(){ toast('Copy failed — select it manually'); }); }catch(err){ toast('Copy failed — select it manually'); } });
+$('sConnect').addEventListener('click', async function(e){ e.preventDefault();
+  state.spClientId=$('sClient').value.trim(); await save(); spLogin(); });
+$('sDisconnect').addEventListener('click', async function(e){ e.preventDefault();
+  SP.token=null; SP.refresh=null; SP.dev=null; await kvSet('sp',null); fillSettings(); loadDevices(); render(); toast('Spotify disconnected'); });
+$('sDevice').addEventListener('change', function(e){ var o=e.target.selectedOptions[0]; state.spDevice=e.target.value; state.spDeviceName=e.target.value ? o.textContent.replace(/ \((Smartphone|Computer|Speaker|TV|AVR|Tablet|GameConsole|CastAudio|CastVideo|Automobile|Unknown|asleep)\)$/,'') : ''; SP.dev=null; save(); toast(e.target.value ? 'Locked to '+state.spDeviceName : 'Auto: this iPhone'); });
+$('sRefreshDev').addEventListener('click', function(e){ e.preventDefault(); SP.dev=null; loadDevices(); });
+$('sPasteBtn').addEventListener('click', async function(e){ e.preventDefault();
+  state.spClientId=$('sClient').value.trim(); await save();
+  try{ var res=await spHandleRedirect($('sPaste').value.trim());
+    if(res==='ok'){ toast('Spotify connected 🎧'); fillSettings(); loadDevices(); render(); }
+    else if(res==='nopending'){ toast('That link is from a different login — tap Connect again'); }
+    else { toast('That doesn\'t look like a login link'); }
+  }catch(err){ toast('Login failed: '+err.message); } });
+$('sAddTeam').addEventListener('click', async function(e){ e.preventDefault();
+  T().name=$('sTeam').value.trim()||T().name; if(await addTeam()) fillSettings(); });
+$('sDelTeam').addEventListener('click', async function(e){ e.preventDefault();
+  if(state.teams.length<2) return;
+  var tm=T(); if(!confirm('Delete '+tm.name+' and its Intro/GOAL songs?')) return;
+  var tsl=teamSlots(tm); for(var q=0;q<tsl.length;q++){ if(tsl[q].file) await fileDrop(tsl[q].file); }
+  state.teams=state.teams.filter(function(x){ return x!==tm; }); state.activeTeam=state.teams[0].id;
+  await save(); fillSettings(); render(); toast(tm.name+' deleted'); });
+$('sKeepPick').addEventListener('click', function(e){ e.preventDefault(); openSpSearch('keep', null, 'silent track'); });
+$('sKeepStart').addEventListener('click', async function(e){ e.preventDefault(); toast((await spKeepAlive()) ? 'Spotify is awake 🤫' : 'Could not reach Spotify on your phone — open Spotify once, then try again'); });
+$('sKeepOff').addEventListener('click', function(e){ e.preventDefault(); state.spKeepUri=''; state.spKeepName=''; spKeepOn=false; spPause(); save(); fillSettings(); toast('Keep-awake off'); });
+$('sProtect').addEventListener('click', async function(e){ e.preventDefault();
+  await drawStorage();
+  toast(protectedState ? 'Songs protected 🔒' : 'The iPhone said no for now — make sure you opened the app from the Home Screen icon');
+});
+$('sReset').addEventListener('click', async function(e){ e.preventDefault();
+  if(!confirm('Remove all your songs and settings?')) return;
+  var keys=[]; state.teams.forEach(function(tm){ teamSlots(tm).forEach(function(x){ keys.push(x.file); }); }); keys=keys.concat(state.tiles.map(function(t){return t.file;})); Object.keys(state.fx||{}).forEach(function(k){ keys.push(state.fx[k].file); });
+  for(var i=0;i<keys.length;i++){ if(keys[i]) await fileDel(keys[i]); }
+  await kvSet('state', null); await kvSet('sp', null);
+  location.href = spRedirect(); });
+$('spBackCopy').addEventListener('click', function(e){ e.preventDefault();
+  try{ navigator.clipboard.writeText($('spBackUrl').textContent).then(function(){ toast('Copied — now open the Soundboard from your Home Screen'); }); }catch(err){} });
+$('spBackClose').addEventListener('click', function(e){ e.preventDefault(); $('spBack').close(); });
+
+/* ---------- swap a built-in sound for a real recording ---------- */
+var fxKey=null;
+function drawFx(){ var r=state.fx[fxKey], f=FX[fxKey];
+  $('fxTitle').textContent=f.em+' '+f.name; $('fxFile').textContent = r && r.file ? '🎙️ '+r.fileName : 'Using the built-in sound';
+  $('fxReset').hidden=!(r && r.file); $('fxHornNote').hidden = fxKey!=='horn'; }
+function openFx(k){ fxKey=k; drawFx(); $('fxDlg').showModal(); }
+$('fxChoose').addEventListener('click', function(e){ e.preventDefault(); $('fxPick').click(); });
+$('fxPick').addEventListener('change', async function(e){
+  var file=e.target.files && e.target.files[0]; e.target.value=''; if(!file || !fxKey) return;
+  var nk; try{ nk=await storeFile(file); }catch(err){ fullMsg(); return; }
+  var old=state.fx[fxKey]; if(old && old.file) await fileDrop(old.file);
+  state.fx[fxKey]={file:nk, fileName:file.name}; delete fxBuf[fxKey];
+  await save(); var buf=await fxLoad(fxKey); drawFx(); render();
+  if(!buf){ toast("Couldn't read that file — try an MP3 or M4A"); } else { toast('Saved — '+FX[fxKey].name+' now uses your sound'); }
+});
+$('fxTest').addEventListener('click', function(e){ e.preventDefault(); if(fxKey){ fxStopAll(); playFX(fxKey); } });
+$('fxReset').addEventListener('click', async function(e){ e.preventDefault();
+  var r=state.fx[fxKey]; if(r && r.file) await fileDrop(r.file); delete state.fx[fxKey]; delete fxBuf[fxKey];
+  await save(); drawFx(); render(); toast('Back to the built-in sound'); });
+$('fxClose').addEventListener('click', function(e){ e.preventDefault(); fxStopAll(); $('fxDlg').close(); });
+
+/* ---------- backup & restore (setup file + re-link songs by file name) ---------- */
+function allSlots(){                     /* every place a song/sound file can live */
+  var out=[];
+  state.tiles.forEach(function(t){ if(!isSp(t)) out.push(t); });
+  state.teams.forEach(function(tm){ teamSlots(tm).forEach(function(x){ if(!isSp(x)) out.push(x); }); });
+  Object.keys(state.fx||{}).forEach(function(k){ out.push(state.fx[k]); });
+  return out.filter(function(x){ return x && x.fileName; });
+}
+function missingSlots(){ return allSlots().filter(function(x){ return !x.file; }); }
+function nameKey(n){ return String(n||'').trim().toLowerCase(); }
+function drawBackup(){
+  var miss=missingSlots(), names={}; miss.forEach(function(x){ names[nameKey(x.fileName)]=x.fileName; });
+  var n=Object.keys(names).length, last=state.lastBackup ? new Date(state.lastBackup).toLocaleDateString() : null;
+  var el=$('bkNote');
+  if(n){ el.textContent='⚠️ '+n+' song file'+(n===1?'':'s')+' to re-link: '+Object.keys(names).slice(0,6).map(function(k){return names[k];}).join(', ')+(n>6?'…':''); el.style.color='var(--gold)'; }
+  else { el.textContent = last ? '✅ All songs linked · last setup file saved '+last : '✅ All songs linked · no setup file saved yet'; el.style.color = last ? '#2fd27a' : 'var(--muted)'; }
+  $('bkLink').hidden = !n;
+}
+$('bkSave').addEventListener('click', async function(e){ e.preventDefault();
+  var copy=JSON.parse(JSON.stringify(state));
+  var strip=function(x){ if(x && 'file' in x) x.file=null; };
+  copy.tiles.forEach(strip); copy.teams.forEach(function(tm){ teamSlots(tm).forEach(strip); });
+  Object.keys(copy.fx||{}).forEach(function(k){ strip(copy.fx[k]); });
+  delete copy.lastBackup;
+  var d=new Date(), stamp=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+  var json=JSON.stringify({app:'rink-soundboard', format:1, saved:d.toISOString(), state:copy}, null, 1);
+  var file=new File([json], 'Soundboard-setup-'+stamp+'.json', {type:'application/json'});
+  var done=false;
+  try{ if(navigator.canShare && navigator.canShare({files:[file]})){ await navigator.share({files:[file], title:'Soundboard setup'}); done=true; } }
+  catch(err){ if(err && err.name==='AbortError'){ toast('Not saved'); return; } }
+  if(!done){ var a=document.createElement('a'); a.href=URL.createObjectURL(file); a.download=file.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000); }
+  state.lastBackup=d.toISOString(); await save(); drawBackup();
+  toast(done ? 'Choose "Save to Files" (or OneDrive) to keep it' : 'Setup file downloaded');
+});
+$('bkLoad').addEventListener('click', function(e){ e.preventDefault(); $('bkPick').click(); });
+$('bkPick').addEventListener('change', async function(e){
+  var f=e.target.files && e.target.files[0]; e.target.value=''; if(!f) return;
+  var data; try{ data=JSON.parse(await f.text()); }catch(err){ toast("That doesn't look like a setup file"); return; }
+  var ns = data && (data.app==='rink-soundboard' || data.app==='dolphins-soundboard') && data.state;
+  if(!ns || !ns.teams || !ns.tiles){ toast("That doesn't look like a Soundboard setup file"); return; }
+  if(!confirm('Replace your current buttons and settings with this setup file? Songs already on this phone are kept and re-used where the file names match.')) return;
+  var have={};                                   /* songs already stored here, by file name */
+  allSlots().forEach(function(x){ if(x.file) have[nameKey(x.fileName)]=x.file; });
+  var used={}, link=function(x){ if(!x || isSp(x) || !x.fileName) return; var k=have[nameKey(x.fileName)]; x.file=k||null; if(k) used[k]=1; };
+  ns.tiles.forEach(link); ns.teams.forEach(function(tm){ teamSlots(tm).forEach(link); });
+  ns.fx=ns.fx||{}; Object.keys(ns.fx).forEach(function(k){ if(!FX[k]) delete ns.fx[k]; else link(ns.fx[k]); });
+  var old=allSlots().map(function(x){ return x.file; }).filter(Boolean);
+  for(var i=0;i<old.length;i++){ if(!used[old[i]]) await fileDel(old[i]); }
+  var keepSp={spClientId:state.spClientId};
+  Object.keys(ns).forEach(function(k){ state[k]=ns[k]; });
+  if(!state.spClientId) state.spClientId=keepSp.spClientId;
+  if(!state.teams.length) state.teams=[newTeam('My Team','team1',GOAL_DEFAULT)];
+  if(!state.teams.some(function(t){ return t.id===state.activeTeam; })) state.activeTeam=state.teams[0].id;
+  spStrip(); fxBuf={}; await save(); $('vol').value=state.volume; fillSettings(); render(); fxPreload();
+  var n=missingSlots().length;
+  toast(n ? 'Setup loaded — now tap 🔗 Re-link song files and select your songs' : 'Setup loaded — all songs ready 🎉');
+});
+$('bkLink').addEventListener('click', function(e){ e.preventDefault(); $('linkPick').click(); });
+$('linkPick').addEventListener('change', async function(e){
+  var files=[].slice.call(e.target.files); e.target.value=''; if(!files.length) return;
+  var byName={}; missingSlots().forEach(function(x){ var k=nameKey(x.fileName); (byName[k]=byName[k]||[]).push(x); });
+  var linked=0, extra=0;
+  for(var i=0;i<files.length;i++){
+    var f=files[i], slots=byName[nameKey(f.name)];
+    if(!slots){ extra++; continue; }
+    var key; try{ key=await storeFile(f); }catch(err){ if(err.full){ await save(); render(); drawBackup(); fullMsg(); return; } continue; }
+    slots.forEach(function(x){ x.file=key; }); delete byName[nameKey(f.name)]; linked++;
+    if(linked % 10 === 0) toast('Linking… '+linked+' songs');
+  }
+  fxBuf={}; await save(); render(); drawBackup(); drawStorage(); fxPreload();
+  var left=Object.keys(byName).length;
+  toast('Linked '+linked+' song'+(linked===1?'':'s')+(left ? ' · '+left+' still missing' : ' · all set 🎉')+(extra ? ' · '+extra+' not needed' : ''));
+});
+
+/* ---------- layout, colours, help ---------- */
+function drawLegendEdit(){
+  var box=$('legendEdit'); box.innerHTML='';
+  COLORS.forEach(function(c){
+    var r=document.createElement('div'); r.className='lgrow'; var i=document.createElement('i'); i.style.background=SWATCH[c];
+    var inp=document.createElement('input'); inp.type='text'; inp.maxLength=24; inp.value=state.legend[c]||''; inp.setAttribute('aria-label', c+' meaning');
+    inp.addEventListener('input', function(){ state.legend[c]=inp.value; save(); drawLegend(); });
+    r.appendChild(i); r.appendChild(inp); box.appendChild(r);
+  });
+}
+$('sAddGroups').addEventListener('click', async function(e){ e.preventDefault();
+  var added=DEFAULT_SECTIONS.filter(function(g){ return state.sections.indexOf(g)<0; });
+  added.forEach(function(g){ state.sections.push(g); }); await save(); render();
+  toast(added.length ? 'Added: '+added.join(', ') : 'You already have all the suggested groups'); });
+$('sClearStars').addEventListener('click', async function(e){ e.preventDefault();
+  var n=0; state.tiles.forEach(function(t){ if(t.star){ t.star=false; n++; } }); await save(); render(); toast(n ? 'Tonight cleared' : 'Nothing in Tonight'); });
+$('helpBtn').addEventListener('click', function(){ drawLegend(); $('helpDlg').showModal(); });
+$('helpClose').addEventListener('click', function(e){ e.preventDefault(); $('helpDlg').close(); });
+$('extendBtn').addEventListener('click', extendPlay);
+
+var wakeLock=null, wantAwake=false;
+$('wakeBtn').addEventListener('click', async function(){
+  try{
+    if(wantAwake){ wantAwake=false; if(wakeLock) await wakeLock.release(); wakeLock=null; $('wakeBtn').classList.remove('on'); toast('Screen can sleep'); return; }
+    wakeLock = await navigator.wakeLock.request('screen'); wantAwake=true; $('wakeBtn').classList.add('on'); toast('Screen will stay on');
+    wakeLock.addEventListener('release', function(){ wakeLock=null; });
+  }catch(err){ toast('Keep-awake not supported — set Auto-Lock to Never'); }
+});
+document.addEventListener('visibilitychange', function(){
+  if(document.visibilityState==='visible'){
+    SP.dev=null;
+    if(wantAwake && !wakeLock){ navigator.wakeLock.request('screen').then(function(l){ wakeLock=l; l.addEventListener('release',function(){ wakeLock=null; }); }).catch(function(){}); }
+  }
+});
+
+/* ---------- boot ---------- */
+(async function(){
+  await openDB();
+  var s = await kvGet('state');
+  if(s){
+    if(!s.teams){                                   /* upgrade from single-team versions */
+      var t1=newTeam(s.team||'My Team','team1');
+      if(s.intro) Object.assign(t1.intro, s.intro, {id:'team1-intro'});
+      if(s.goal) Object.assign(t1.goal, s.goal, {id:'team1-goal'});
+      if(!t1.goal.src) t1.goal.src='file';
+      if(t1.goal.src==='file' && !t1.goal.file) Object.assign(t1.goal, GOAL_DEFAULT);
+      s.teams=[t1]; s.activeTeam='team1'; delete s.intro; delete s.goal; delete s.team;
+    }
+    Object.keys(s).forEach(function(k){ state[k]=s[k]; });
+    if(!state.teams.length) state.teams=[newTeam('My Team','team1',GOAL_DEFAULT)];
+  }
+  if(!state.fx) state.fx={};
+  state.teams.forEach(teamSlots);
+  if(!state.legend) state.legend=Object.assign({},DEFAULT_LEGEND);
+  if(!state.collapsed) state.collapsed={};
+  if(state.showLegend===undefined) state.showLegend=true;
+  spStrip();
+  var sp = await kvGet('sp');
+  if(sp){ SP.token=sp.token; SP.exp=sp.exp; SP.refresh=sp.refresh; }
+  $('vol').value=state.volume;
+  if(/[?&](code|error)=/.test(location.search) && spAvailable()){
+    try{
+      var res = await spHandleRedirect(location.href);
+      if(res==='nopending'){ $('spBackUrl').textContent=location.href; $('spBack').showModal(); }
+      else { history.replaceState(null,'',spRedirect()); toast(res==='ok' ? 'Spotify connected 🎧 — GOAL is ready' : 'Spotify login cancelled'); }
+    }catch(err){ history.replaceState(null,'',spRedirect()); toast('Spotify login failed: '+err.message); }
+  }
+  render(); tick(); fxPreload();
+  if(persistent && songCount()) protectStorage();
+  document.addEventListener('pointerdown', function warm(){ ac(); teamSlots(T()).forEach(function(t){ if(t.file && !isSp(t)) getPlayer(t); }); document.removeEventListener('pointerdown', warm); });
+  if(window.PWA_KIT && 'serviceWorker' in navigator && location.protocol==='https:'){ try{ navigator.serviceWorker.register('sw.js'); }catch(e){} }
+})();
+})();
+</script>
+</body>
+</html>
