@@ -4,12 +4,11 @@
 
 No app store, no account, no ads, no tracking. Once your songs are loaded it works with **no signal**, which is useful in rinks with bad reception.
 
-<!-- Screenshots: add images to a /screenshots folder and uncomment
 <p align="center">
-  <img src="screenshots/iphone.png" width="260" alt="iPhone layout">
-  <img src="screenshots/ipad.png" width="520" alt="iPad layout">
+  <img src="screenshots/01-board-iphone.png" width="260" alt="Soundboard on iPhone">
+  &nbsp;
+  <img src="screenshots/02-board-ipad.png" width="520" alt="Soundboard on iPad, landscape">
 </p>
--->
 
 ---
 
@@ -74,6 +73,8 @@ If your association or a teammate already hosts it, open their link in **Safari*
 
 ## 📲 Install on iPhone / iPad
 
+<p align="center"><img src="screenshots/03-add-to-home-screen.png" width="260" alt="Safari Share menu with Add to Home Screen"></p>
+
 1. Open the link in **Safari**. It must be Safari for Add to Home Screen to work on iOS.
 2. Tap **Share** (the square with the arrow), then **Add to Home Screen**, then **Add**.
 3. **Always open it from the Home Screen icon.** That's where your songs are saved.
@@ -83,6 +84,12 @@ If your association or a teammate already hosts it, open their link in **Safari*
 ---
 
 ## 🎛️ First-time setup
+
+<p align="center">
+  <img src="screenshots/04-edit-mode.png" width="360" alt="Edit mode">
+  &nbsp;
+  <img src="screenshots/05-button-editor.png" width="360" alt="Editing a button: start time, length, colour">
+</p>
 
 1. Tap **⚙️ Settings**, then rename **My Team** to your team's name. Add more teams there if you need them.
 2. Tap **Edit**, then:
@@ -97,6 +104,12 @@ Song files can be MP3, M4A, AAC or WAV. Put them in the Files app first, from iC
 ---
 
 ## 🗂️ How to organize
+
+<p align="center">
+  <img src="screenshots/06-legend-tonight.png" width="360" alt="Colour legend, Tonight row and folded groups">
+  &nbsp;
+  <img src="screenshots/07-help.png" width="360" alt="Built-in help with suggested snippet lengths">
+</p>
 
 **Groups say *when* you play something. Colours say *how loud* it feels.**
 
@@ -131,6 +144,8 @@ Default colours: 🔴 High energy · 🟡 Clap-along / chant · 🔵 Groove · �
 ---
 
 ## 💾 Backup, new devices and sharing
+
+<p align="center"><img src="screenshots/08-backup.png" width="360" alt="Settings: storage and backup and restore"></p>
 
 Songs are stored **on each device** and never uploaded anywhere. The setup file holds your layout (buttons, groups, teams, start times, lengths, colours), not the music itself.
 
